@@ -1,4 +1,4 @@
-const AssessmentToolAdvert = ({ strategyName }) => (
+const AssessmentToolAdvert = ({ strategyName }: { strategyName: string }) => (
   <div className="card-demo" style={{ marginTop: '1.5rem', maxWidth: '400px' }}>
     <div className="card" style={{ backgroundColor: 'var(--ifm-color-emphasis-0)' }}>
       <div className="card__header">

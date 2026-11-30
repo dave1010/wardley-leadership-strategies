@@ -7,12 +7,12 @@ import {
 } from '@docusaurus/plugin-content-docs/client';
 import DocCard from '@theme/DocCard';
 import type { Props } from '@theme/DocCardList';
-import {
+import type {
   PropSidebarItem,
   PropSidebarItemCategory,
   PropSidebarItemLink,
-  type PropSidebar,
-  type PropSidebarBreadcrumbsItem,
+  PropSidebar,
+  PropSidebarBreadcrumbsItem,
 } from '@docusaurus/plugin-content-docs';
 import { useLocation } from '@docusaurus/router';
 import { isSamePath } from '@docusaurus/theme-common/internal';

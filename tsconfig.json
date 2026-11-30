@@ -2,9 +2,12 @@
   // This file is not used in compilation. It is here just for a nice editor experience.
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
-    "baseUrl": ".",
-    "types": ["node", "jest", "@testing-library/jest-dom"],
-    "typeRoots": ["./node_modules/@types"]
+    // Clear baseUrl inherited from Docusaurus, which TypeScript 7 no longer supports.
+    "baseUrl": null,
+    "paths": {
+      "@site/*": ["./*"]
+    },
+    "types": ["node", "jest"]
   },
   "exclude": [
     ".docusaurus",
