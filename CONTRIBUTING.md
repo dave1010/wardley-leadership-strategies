@@ -1,7 +1,7 @@
 # Contributing and Site Context
 
 - The site is built with Docusaurus.
-- Main files are in `./docs`
+- Site content lives in `docs/`. Blog posts live in `blog/`.
 
 ## Strategies
 
@@ -19,7 +19,7 @@
 Strategies should aim to follow this format as closely as possible.
 
 1. Front matter YAML
-2. 1 single senence accessible description in bold (`**`)
+2. A one-sentence description in bold (`**`)
 3. Quote from Simon Wardley if he directly references the strategy. Eg
 
    ```md
@@ -45,7 +45,7 @@ Strategies should aim to follow this format as closely as possible.
    Think about what a leader would need to know. Start with `### Core challenge` paragraph, `### Key leadership skills required` bullet points and `### Ethical considerations` paragraph. Add other subsections as needed.
 8. `## 📋 **How to Execute**`
    - Either a simple ordered list or a numbered subsections.
-9.  `## 📈 **Measuring Success**`
+9. `## 📈 **Measuring Success**`
    - Unordered list of 3-5 bullet points. Metrics provided should be specific and indicative of the strategy's impact.
 10. `## ⚠️ **Common Pitfalls and Warning Signs**`
     - `###` subsection and a sentence or 2 for each one. These should highlight realistic risks and be distinct from the "When to Avoid" criteria.
@@ -150,14 +150,12 @@ Strategies _should_ have an assessment tool when appropriate. The assessment too
 
 The `MapSignals` list items should be things that someone could answer when looking at a map they've just made.
 These should not be generic.
-`Readiness` is more about Doctrine and organisational capability, maturity and culture. These should be specific skills
-or capabilities that are directly relevant to the strategy - i.e. one or more of the steps in "How to Execute" hinges on them.
-or at least generic skills that make it clear where they are applied in relation to the strategy.
+`Readiness` covers doctrine and organisational capacity. Use capabilities the strategy depends on and explain where they matter.
 4-7 of each is a good number but stick to what's important: insignificant indicators will skew the results.
 
 ### Strategic Insights
 
-The `## 🧠 **Strategic Insights**` section of a strategy is where the big ideas live. It's critical that these are well thought out, expert insights that are related to the specific strategy. Not just a vague idea or summary. These should add significant depth to the page. They can even expand the strategy beyond its confines a bit, whether that's more practical business thoughts, mental models, philosophy (don't get carried away!), left field techniques or practices, etc. See [notes/authoritative-content-writing.md](./.agents/skills/authoritative-content-writing/SKILL.md) for additional guidance on writing with authority, [notes/strategy-page-best-practices.md](./.agents/skills/strategy-page-best-practices/SKILL.md) for examples of what high-quality strategy content covers, and [notes/excellent-essay-writing.md](./.agents/skills/excellent-essay-writing/SKILL.md) for a step-by-step playbook on crafting persuasive essays.
+The `## 🧠 **Strategic Insights**` section of a strategy is where the big ideas live. It's critical that these are well thought out, expert insights that are related to the specific strategy. Not just a vague idea or summary. These should add significant depth to the page. They can even expand the strategy beyond its confines a bit, whether that's more practical business thoughts, mental models, philosophy (don't get carried away!), left field techniques or practices, etc. See [writing with authority](./.agents/skills/authoritative-content-writing/SKILL.md) for additional guidance on writing with authority, [strategy page best practices](./.agents/skills/strategy-page-best-practices/SKILL.md) for examples of what high-quality strategy content covers, and [the essay-writing playbook](./.agents/skills/excellent-essay-writing/SKILL.md) for a step-by-step playbook on crafting persuasive essays.
 
 - Only put relevant insights here, not generic ones.
 - Consider evolution stages, counterplay, value chains, users, markets, leverage, higher order thinking, wider goals, etc.
@@ -171,7 +169,7 @@ The blog currently focuses on the **AI and Leadership** series. All posts live i
 
 - Blog posts are single Markdown files in the root of `./blog`.
 - Name files using the publish date followed by a short slug, e.g. `2025-10-05-age-of-diffused-agency.md`.
-- Keep the slug in the filename aligned with the `slug` field in the front matter (see below).
+- Match the short slug in the filename to the final part of the front matter `slug`, e.g. `ai-and-leadership/age-of-diffused-agency`.
 - Author metadata lives in `./blog/authors.yml`. Reuse existing author IDs; add new authors there first if needed.
 - Each post starts with YAML front matter. Follow the structure already used.
 - Add `<!-- truncate -->` after the intro paragraph(s) so the listing page shows an excerpt.
@@ -205,14 +203,13 @@ The blog currently focuses on the **AI and Leadership** series. All posts live i
 - When editing a strategy, prefer linking to the existing book page (eg `[Platform Revolution](/books/platform-revolution)`) instead of an external retailer or review. Create or update the book page first if it does not exist.
 - Use the `<BookRef isbn="9781234567890" />` component when referencing a book inside MDX content. The component resolves the ISBN against the site-wide books index generated by `src/books-index/index.js`, so you don't need to import it manually.
 
-
 ## Tone, Voice and Style
 
 - A mix of paragraphs and bullet points, tending towards paragraphs.
 - Bold and italic for emphasis is OK but don't overuse.
-- See [notes/authoritative-content-writing.md](./.agents/skills/authoritative-content-writing/SKILL.md) for advice on writing with authority.
+- See [writing with authority](./.agents/skills/authoritative-content-writing/SKILL.md).
 
-Remember that there are 60+ strategies. Consider whether content is applicable to *all*, *many*, *few* or just *one* strategy. Most content in a stragegy should be relevant to *only* that strategy. There might be some content that is relevant to a few strategies, but it should be the exception rather than the rule. If content applies to many or all strategies, it should be in the main site content, not in a specific strategy. Also consider that strategies are related: sub strategies, counterplay, etc. If content is relevant to a sub-strategy or counterplay, it should be in the sub-strategy or counterplay, not in the main strategy (which links and provides a summary).
+Remember that there are 60+ strategies. Consider whether content is applicable to *all*, *many*, *few* or just *one* strategy. Most content in a strategy should be relevant to *only* that strategy. There might be some content that is relevant to a few strategies, but it should be the exception rather than the rule. If content applies to many or all strategies, it should be in the main site content, not in a specific strategy. Also consider that strategies are related: sub strategies, counterplay, etc. If content is relevant to a sub-strategy or counterplay, it should be in the sub-strategy or counterplay, not in the main strategy (which links and provides a summary).
 
 ## Markdown formatting
 
@@ -224,24 +221,20 @@ Remember that there are 60+ strategies. Consider whether content is applicable t
 
 This project uses `markdownlint-cli` to enforce markdown style and consistency.
 
-To check for linting errors in the `docs` directory, run:
+To lint Markdown in `docs/` and `blog/`, run the following.
 
 ```bash
 npm run lint:md
 ```
 
-To automatically fix linting errors, run:
+To auto-fix a single file, pass its path to the linter. Use `npm run lint:md:fix` to fix both trees, then review the diff.
 
 ```bash
-npm run lint:md:fix
+npm exec -- markdownlint --dot --fix blog/2025-10-05-age-of-diffused-agency.md
 ```
 
 ## Maintenance Scripts and Tests
 
 The utilities in `./scripts` help keep related links in sync when you edit many strategy files or reorganise content. See [scripts/README.md](./scripts/README.md) for a workflow that checks for missing and reciprocal links before adding them automatically.
 
-When changing any content in `/docs`, run the Python tests to check for content quality issues:
-
-```bash
-python -m pytest tests
-```
+For Python test setup and the checks to run after editing content, see [Development checks](./README.md#development-checks).

@@ -2,77 +2,62 @@
 
 The Compendium of Wardley Mapping Leadership Gameplays and Strategies.
 
-If you landed here accidentally, this is the source behind the site.
-You can view the live site at [`wardleyleadershipstrategies.com`](https://www.wardleyleadershipstrategies.com).
-
 ## Contributing
 
-Contributions welcome.
-
-You can easily add and edit content from Github, without cloning the repo or running any code.
-
-Browse the Markdown files in [`./docs/strategies`](./docs/strategies) and click the edit button.
+You can edit content directly on GitHub. Browse the strategy pages in [`docs/strategies`](./docs/strategies) or posts in [`blog`](./blog) and use the file's edit button. See [CONTRIBUTING.md](./CONTRIBUTING.md) for content structure and links.
 
 ## Development
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
-
 ### Installation
 
+Use Node.js 24, as declared in [`package.json`](./package.json). Install from the lockfile with the same command as CI.
+
 ```bash
-npm install
+npm ci
 ```
 
-### Local Development
+### Serve and build
 
 ```bash
 npm start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-### Build
-
-```bash
 npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+`npm start` runs the Docusaurus development server with live reload. The production build writes to `build/` and checks routes, links and MDX. Inspect build warnings for broken Markdown links. To check the built site in a browser, run `npm run serve`.
 
-**Note:** If you encounter issues with the faster build (e.g., on `android-arm64` environments), you can disable it by setting the `DISABLE_FASTER_BUILD` environment variable:
+If the faster build fails on your platform, use the webpack fallback.
 
 ```bash
 DISABLE_FASTER_BUILD=true npm run build
 ```
 
-### Deployment
+The `main` branch deploys to Vercel.
 
-The `main` branch is deployed live with Vercel. This typically takes 1 or 2 minutes.
+### Development checks
 
-## Running Tests
-
-### Python
-
-These tests check the content of the site rather than the code. They verify things like reciprocal strategy links and required headings in markdown files.
-
-```bash
-python -m pytest tests
-```
-
-### Node
-
-We use [Jest](https://jestjs.io/) and [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) for unit and component testing. Test files are located alongside the components they cover (e.g., `src/components/MyComponent/MyComponent.test.tsx`).
-
-Run the Node tests with:
+Run the Node checks for code, configuration and dependency changes. Run Markdown lint for edits in `docs/` or `blog/`.
 
 ```bash
 npm test
+npm run typecheck
+npm run lint:md
 ```
 
-Or run them in watch mode:
+Run the production build for code, configuration and dependency changes, and for content changes that affect routes, links or MDX rendering. Jest tests sit alongside the components. For watch mode, use `npm run test:watch`. Jest mocks CSS modules, so check styles in the served build.
+
+The Python tests check site content, including reciprocal strategy links and required headings. Run them for changes in `docs/`. CI uses Python 3.11. With Python 3.11 available as `python`, run the following in a POSIX shell.
 
 ```bash
-npm run test:watch
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pytest tests
 ```
 
-CSS module imports are mocked during testing, so tests do not rely on actual styles.
+### Updating dependencies
+
+Use `npm install` or `npm update` for intentional upgrades. Commit the updated lockfile and verify a clean `npm ci`, the development checks and `npm audit`. Review the overrides in `package.json` when their upstream packages change.
+
+Keep the Docusaurus packages on the same release. Keep Babel on 7.x while the Jest and Docusaurus toolchains still need it. Babel 8 caused peer conflicts and left TypeScript syntax in the production bundle during the last upgrade. Use `import type` for Docusaurus type declarations in client-side components so the bundler can drop those imports.
+
+After upgrading Mermaid or KaTeX, serve the production build and open a [Wardley Map page](https://www.wardleyleadershipstrategies.com/climatic-patterns/everything-evolves) and the [maths example](https://www.wardleyleadershipstrategies.com/markdown-features/math-equations). The KaTeX stylesheet is resolved from the same installed package used by the maths renderer.
