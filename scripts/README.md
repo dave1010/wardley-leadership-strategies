@@ -2,17 +2,10 @@
 
 Utilities for keeping the strategy markdown files consistent.
 
-Most of the old "check_*" scripts have been replaced by Python tests.
-Run `pytest` from the repository root to check for content issues such as:
-
-- reciprocal strategy links
-- missing "Relevant Climatic Patterns" sections
-- unexplained related links
-- required headings in strategy documents
-
-Helper scripts:
+For content validation, see the Python tests in [Development checks](../README.md#development-checks).
 
 ## `generate-strategy-navigator.js`
+
 Reads the Strategy Navigator front matter fields (e.g. `stages`, `goals`,
 `pressures`, etc.) from every strategy and regenerates
 `src/data/strategyNavigator.ts`. Run this after updating the navigator metadata
