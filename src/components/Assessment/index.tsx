@@ -28,7 +28,7 @@ const useOptionalDoc = (): ReturnType<typeof useDoc> | null => {
   }
 };
 
-const Assessment = ({ children, strategyName }) => {
+const Assessment = ({ children, strategyName }: AssessmentSectionProps & { strategyName: string }) => {
   const mapSignals = extractStatements(children, MapSignals);
   const readiness = extractStatements(children, Readiness);
 

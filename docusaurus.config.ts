@@ -12,7 +12,7 @@ const config: Config = {
   favicon: 'img/knight-cropped.jpg',
 
   future: {
-    experimental_faster: {
+    faster: {
       rspackBundler: process.env.DISABLE_FASTER_BUILD !== 'true',
       rspackPersistentCache: process.env.DISABLE_FASTER_BUILD !== 'true',
       ssgWorkerThreads: process.env.DISABLE_FASTER_BUILD !== 'true',
@@ -69,17 +69,6 @@ const config: Config = {
     },
   ],
 
-  stylesheets: [
-    {
-      href: 'https://cdn.jsdelivr.net/npm/katex@0.13.24/dist/katex.min.css',
-      type: 'text/css',
-      integrity:
-        'sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM',
-      crossorigin: 'anonymous',
-    },
-  ],
-
-
   presets: [
     [
       'classic',
@@ -104,7 +93,10 @@ const config: Config = {
           blogSidebarTitle: 'AI & Leadership',
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: [
+            require.resolve('katex/dist/katex.min.css', {paths: [require.resolve('rehype-katex')]}),
+            './src/css/custom.css',
+          ],
         },
       } satisfies Preset.Options,
     ],
