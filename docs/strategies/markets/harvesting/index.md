@@ -65,6 +65,29 @@ This strategy offers several powerful advantages:
 - **Reduced Risk:** By waiting for a clear winner to emerge, the platform owner significantly reduces the risk of investing in ideas that won't gain traction.
 - **Increased Agility:** It allows a large company to innovate and respond to market needs much faster than if it relied solely on its internal development processes.
 
+### Wardley Map example — Which extension to bring in-house
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Editor [0.96, 0.57]
+component Publishing workflow [0.75, 0.57] label [12, 5]
+component Image resizing [0.48, 0.44] label [21, -6]
+component Rights review [0.54, 0.26] label [-91, 25]
+component Publishing platform [0.16, 0.66] label [12, 5]
+
+Editor -> Publishing workflow
+Publishing workflow -> Image resizing
+Publishing workflow -> Rights review
+Image resizing -> Publishing platform
+Rights review -> Publishing platform
+
+evolve Image resizing 0.68
+```
+
+Platform logs show publishers installing several near-identical resizing extensions. The operator could acquire one and offer it to everyone. Leave rights review to specialists while publishers still disagree on what counts as clearance.
+
 ## 🗺️ **Real-World Examples**
 
 ### Apple's App Store

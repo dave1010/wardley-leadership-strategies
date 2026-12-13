@@ -65,6 +65,27 @@ By involving users as partners, companies can:
 - **Reduce Market Risk:** Co-creation provides continuous validation from the target market, reducing the risk of building something nobody wants.
 - **Foster a Community:** The collaborative process can build a strong, engaged community around a product or brand.
 
+### Wardley Map example — Designing the handover together
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Shift supervisor [0.96, 0.46]
+component Safe handover [0.75, 0.46] label [16, -6]
+component Exception prompts [0.55, 0.22] label [-124, 25]
+component Shift log [0.42, 0.62] label [12, 5]
+component Job records [0.16, 0.68] label [12, 5]
+
+Shift supervisor -> Safe handover
+Safe handover -> Exception prompts
+Safe handover -> Shift log
+Exception prompts -> Job records
+Shift log -> Job records
+```
+
+Ask outgoing and incoming crews to mark the jobs they would have missed from the log alone. Let them rewrite the prompts and test them on the next shift. Keep the record system fixed so crews can tell which prompts helped.
+
 ## 🗺️ **Real-World Examples**
 
 ### LEGO Ideas

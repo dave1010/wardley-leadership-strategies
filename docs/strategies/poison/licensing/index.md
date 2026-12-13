@@ -68,6 +68,26 @@ By structuring licenses strategically, you can:
 - Create revenue streams via commercial licensing.
 - Lock in partners or customers through exclusive rights.
 
+### Wardley Map example — Can a studio ship its game?
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Game studio [0.96, 0.55]
+component Console release [0.75, 0.55] label [12, 5]
+component Custom gameplay [0.50, 0.39] label [-61, 24]
+component Game engine [0.41, 0.66] label [12, 5]
+component Distribution rights [0.16, 0.46] label [-58, 24]
+
+Game studio -> Console release
+Console release -> Custom gameplay
+Console release -> Game engine
+Game engine -> Distribution rights
+```
+
+A studio can buy an engine subscription but still need separate rights to ship on consoles. Price the licence at the planned release volume and check whether switching engines would force a rewrite of the gameplay.
+
 ## 🗺️ **Real-World Examples**
 
 ### MySQL Dual Licensing

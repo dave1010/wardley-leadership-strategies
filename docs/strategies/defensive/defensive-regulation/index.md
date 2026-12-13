@@ -66,6 +66,26 @@ This is a powerful, albeit controversial, defensive strategy for established pla
 - **Protecting Existing Business Models:** It can be used to protect legacy business models from disruption by new technologies or more efficient competitors.
 - **Leveraging Incumbent Strengths:** Large, established companies often have the resources and expertise to navigate complex regulatory environments more effectively than smaller rivals.
 
+### Wardley Map example — The cost of a local office
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Saver [0.96, 0.63]
+component Savings account [0.75, 0.63] label [12, 5]
+component Identity checks [0.50, 0.39] label [-99, 25]
+component Account ledger [0.41, 0.66] label [12, 5]
+component Branch network [0.16, 0.56] label [32, 5] (inertia)
+
+Saver -> Savings account
+Savings account -> Identity checks
+Savings account -> Account ledger
+Identity checks -> Branch network
+```
+
+Suppose an incumbent asks regulators to require in-person checks. Its branches become an entry condition for every digital rival. Compare fraud rates for remote checks before treating the incumbent’s existing network as essential protection.
+
 ## 🗺️ **Real-World Examples**
 
 ### The Taxi Medallion System

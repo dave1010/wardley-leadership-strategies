@@ -78,6 +78,26 @@ Lobbying is often the first step in a chain that leads to [Defensive Regulation]
 
 Lobbying is the "influence" phase—often a precursor to Defensive Regulation (where rules are enacted), Limitation of Competition (where the environment is shaped to reduce rivalry), or the Standards Game (where a technical approach is institutionalised). Lobbying can also be a counterplay: mobilising users, coalitions, or public opinion to block or reverse a competitor's regulatory move. For detailed mechanisms, see those specific strategies.
 
+### Wardley Map example — Who can issue a repair certificate?
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Appliance owner [0.96, 0.61]
+component Warranty repair [0.75, 0.61] label [12, 5]
+component Repair certificate [0.50, 0.37] label [-113, -15]
+component Spare parts [0.40, 0.69] label [12, 5]
+component Training rules [0.16, 0.34] label [12, 5]
+
+Appliance owner -> Warranty repair
+Warranty repair -> Repair certificate
+Warranty repair -> Spare parts
+Repair certificate -> Training rules
+```
+
+An industry group asks legislators to recognise only manufacturer training. Independent workshops can still buy parts but may lose warranty work. Ask which repair outcomes justify excluding an equivalent independent qualification.
+
 ## 🗺️ **Real-World Examples**
 
 ### Taxi Industry vs. Ride-Sharing (Defensive Lobbying)

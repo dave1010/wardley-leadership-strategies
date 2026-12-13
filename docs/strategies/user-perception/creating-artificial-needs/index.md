@@ -66,6 +66,26 @@ In this strategy, through marketing and influence, a company makes consumers bel
 - May create new product categories.
 - Risks backlash if perceived as manipulative or inauthentic.
 
+### Wardley Map example — Selling a perfect sleep score
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Sleeper [0.96, 0.54]
+component Restful night [0.75, 0.54] label [12, 5]
+component Daily sleep score [0.53, 0.27] label [-114, 25]
+component Alarm clock [0.41, 0.65] label [12, 5]
+component Motion sensor [0.16, 0.68] label [12, 5]
+
+Sleeper -> Restful night
+Restful night -> Daily sleep score
+Restful night -> Alarm clock
+Daily sleep score -> Motion sensor
+```
+
+A watch maker sells coaching whenever its own score dips below a target. Ask users to record how rested they feel before seeing the score. If only the score improves, the subscription may chiefly serve a need the vendor invented.
+
 ## 🗺️ **Real-World Examples**
 
 ### De Beers and the diamond engagement ring

@@ -82,6 +82,28 @@ flowchart TD
     E -- No --> G[Pivot or Exit];
 ```
 
+### Wardley Map example — Backing faster fruit picking
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Orchard owner [0.96, 0.40]
+component Selective harvest [0.75, 0.40] label [16, -6]
+component Gentle gripper [0.56, 0.18] label [-95, 25]
+component Picking rig [0.43, 0.58] label [-69, 25]
+component Bruise testing [0.21, 0.34] label [12, 5]
+component Motors [0.07, 0.78] label [12, 5]
+
+Orchard owner -> Selective harvest
+Selective harvest -> Gentle gripper
+Selective harvest -> Picking rig
+Gentle gripper -> Bruise testing
+Picking rig -> Motors
+```
+
+A grower could fund a gripper start-up while continuing to rent standard rigs. Release the next round of funding only if fruit picked at commercial speed survives the journey to the shop.
+
 ## 🗺️ **Real-World Examples**
 
 ### Google's Acquisition of DeepMind (2014)

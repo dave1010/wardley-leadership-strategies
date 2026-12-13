@@ -69,6 +69,26 @@ Misdirection is valuable because it allows a company to:
 
 Misdirection works by exploiting the fact that competitors monitor each other closely. By carefully controlling the signals you send (public statements, investment hints, product announcements), you can influence what your rivals *think* you are doing. This can cause them to move in ways that leave them vulnerable or give you an advantage. It requires a deep understanding of what information your competitors monitor and how they interpret it.
 
+### Wardley Map example — Reading a retailer’s public launch
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Shopper [0.96, 0.56]
+component Reliable delivery [0.75, 0.56] label [12, 5]
+component Delivery app [0.51, 0.35] label [-42, 24]
+component Stock allocation [0.47, 0.48] label [16, -6]
+component Warehouse system [0.16, 0.65] label [12, 5]
+
+Shopper -> Reliable delivery
+Reliable delivery -> Delivery app
+Reliable delivery -> Stock allocation
+Stock allocation -> Warehouse system
+```
+
+A glossy app launch may draw attention while the retailer quietly improves stock allocation. A rival copying the screens should check cancellation rates first. Fewer missing items would point to the warehouse.
+
 ## 🗺️ **Real-World Examples**
 
 - **Pre-Announcements and Vaporware:** Announcing a product that is not yet ready (vaporware) can deter competitors or influence customer expectations. IBM's announcement of the System/360 Model 91 after a competitor's launch caused a drop in the competitor's sales, even though IBM's product was not available for two years. Microsoft has also been accused of using early announcements to hinder competitors.

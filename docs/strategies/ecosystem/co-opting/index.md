@@ -66,6 +66,29 @@ Companies use this strategy to:
 - **Attract New Users:** Appeal to users of the competing product by offering the features they are used to, but within your own ecosystem.
 - **Accelerate Development:** Imitating a proven feature is often faster and less risky than innovating a new one from scratch.
 
+### Wardley Map example — Matching a rival’s booking feature
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Diner [0.96, 0.58]
+component Dinner reservation [0.75, 0.58] label [12, 5]
+component Vacancy alerts [0.50, 0.38] label [-97, 25]
+component Table search [0.42, 0.61] label [12, 5]
+component Booking calendar [0.16, 0.57] label [12, 5]
+
+Diner -> Dinner reservation
+Dinner reservation -> Vacancy alerts
+Dinner reservation -> Table search
+Vacancy alerts -> Booking calendar
+Table search -> Booking calendar
+
+evolve Vacancy alerts 0.63
+```
+
+A directory adds the vacancy alerts that drew diners to a smaller rival. Once both can send alerts, compare how often a diner can still claim the table on opening the message. The rival may retain an advantage in calendar updates.
+
 ## 🗺️ **Real-World Examples**
 
 ### Instagram vs. Snapchat (The "Stories" Feature)

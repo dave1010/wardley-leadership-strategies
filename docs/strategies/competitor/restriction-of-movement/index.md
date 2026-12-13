@@ -86,6 +86,26 @@ flowchart TD
 
 This view shows how multiple coordinated moves progressively reduce the viable moves available to a rival, making constant monitoring essential to keep the containment tight without overreaching.
 
+### Wardley Map example — Access to the station
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Passenger [0.96, 0.60]
+component Bike hire [0.75, 0.60] label [12, 5]
+component Station docks [0.51, 0.34] label [-90, -15]
+component Booking app [0.41, 0.67] label [12, 5]
+component Site permits [0.16, 0.32] label [12, 5]
+
+Passenger -> Bike hire
+Bike hire -> Station docks
+Bike hire -> Booking app
+Station docks -> Site permits
+```
+
+Imagine a city grants one operator all the station docking permits for five years. A rival can buy a booking app immediately, yet its nearest pickup point sits outside the station. A dockless service could make the restriction irrelevant.
+
 ## 🗺️ **Real-World Examples**
 
 - **Facebook "Circling" Snapchat:** Facebook copied Snapchat's core features across its apps after failing to acquire Snapchat. Instagram Stories, WhatsApp Status, and Facebook Stories effectively encircled Snapchat's niche. This limited Snapchat's growth by restricting its room to maneuver.

@@ -6,6 +6,28 @@ Every map begins with a sense of possibility. This guide stitches together three
 
 Start by drawing a map that connects the user need you care about to the components that make it possible. Highlight emerging elements on the left of the evolution axis. Ask yourself who is already experimenting, what uncertainty remains, and which components could industrialise quickly. A potential First Mover play shows up when the value chain contains a critical component still in Custom-Built or Product stages but close to commoditisation. To build conviction, run lightweight probes—customer interviews, paper prototypes, or pilot partnerships—and capture the signals directly on the map.
 
+### Wardley Map example — Three plays on one map
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Florist [0.96, 0.56]
+component Fresh deliveries [0.75, 0.56] label [12, 5]
+component Wilting forecast [0.54, 0.24] label [-52, 24]
+component Temperature logging [0.36, 0.42] label [-137, 25]
+component Sensors [0.16, 0.73] label [12, 5]
+
+Florist -> Fresh deliveries
+Fresh deliveries -> Wilting forecast
+Fresh deliveries -> Temperature logging
+Temperature logging -> Sensors
+
+evolve Temperature logging 0.78
+```
+
+Read down from the florist to see what a fresh delivery depends on. The arrow shows one possible change. A first mover could turn logging into a service, a follower could buy it once suppliers compete, and a specialist could use the readings to predict which flowers to deliver first.
+
 ## 🧭 **Execute the First Mover Loop Deliberately**
 
 A First Mover advantage is only useful if you can convert it into position before fast followers react. Once you decide to commit, articulate the minimum viable ecosystem you must assemble. This often means bundling supporting services, nurturing early adopters, and establishing standards that others will align to. Publish your intent so the market understands the shape of the space: roadmaps, reference architectures, and open APIs all serve as anchors. Pair the play with [Land Grab](/strategies/positional/land-grab) thinking by securing scarce resources that would be hard to replicate once demand spikes.

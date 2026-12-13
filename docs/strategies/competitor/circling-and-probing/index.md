@@ -72,6 +72,27 @@ This approach reduces risk by using low-cost, low-commitment experiments to gath
 
 The core idea is competitive exploration. A company tests the opponent's defenses and customer response through small experiments (pilot programs, beta products, limited releases). By observing how the market and competitors respond, the company gains insights to inform future actions. This strategy is about learning and adaptation, allowing for adjustments based on the intelligence gathered.
 
+### Wardley Map example — Testing the edge of a delivery area
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Grocer [0.96, 0.58]
+component Same day delivery [0.75, 0.58] label [12, 5]
+component Rural routes [0.51, 0.35] label [-82, 25]
+component City routes [0.41, 0.66] label [12, 5]
+component Dispatch service [0.16, 0.64] label [12, 5]
+
+Grocer -> Same day delivery
+Same day delivery -> Rural routes
+Same day delivery -> City routes
+Rural routes -> Dispatch service
+City routes -> Dispatch service
+```
+
+Offer a few delivery slots along the edge of a rival’s city network. If the rival matches city prices but declines nearby rural orders, test one more route before assuming the gap extends across the county.
+
 ## 🗺️ **Real-World Examples**
 
 * **Netflix’s Entry into Gaming:** Netflix began its move into the gaming market with small steps. It added mobile games for subscribers and experimented with streaming games on TVs and PCs in limited beta tests. This probed a market dominated by console and PC game providers. By assessing user interest and technological feasibility on a small scale, Netflix circled the gaming industry without a large upfront investment.

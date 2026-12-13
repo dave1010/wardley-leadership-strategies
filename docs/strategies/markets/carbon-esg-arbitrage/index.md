@@ -72,6 +72,28 @@ ESG requirements are rewriting buying criteria and cost structures. Firms that c
 
 Carbon & ESG Arbitrage shifts competition away from pure cost or feature battles toward proof, provenance, and regulatory timing. It rewards organizations that can surface trusted emissions data quickly and that can move operations faster than rule changes. It also creates a race to secure low-carbon inputs before they become scarce or standardized.
 
+### Wardley Map example — Choosing where to smelt aluminium
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Carmaker [0.96, 0.61]
+component Aluminium panels [0.75, 0.61] label [12, 5]
+component Smelting contract [0.47, 0.46] label [-116, -15]
+component Sheet rolling [0.41, 0.67] label [12, 5]
+component Emissions records [0.20, 0.38] label [12, 5]
+component Electricity [0.05, 0.84] label [12, 5]
+
+Carmaker -> Aluminium panels
+Aluminium panels -> Smelting contract
+Aluminium panels -> Sheet rolling
+Smelting contract -> Emissions records
+Smelting contract -> Electricity
+```
+
+Compare two smelters under the buyer’s carbon charge. Cheap electricity may lose its price advantage once verified emissions enter the invoice. Recalculate with the same carbon price at both sites to see whether the advantage survives a policy change.
+
 ## 🗺️ **Real-World Examples**
 
 ### Supplier Qualification Through Verified Emissions

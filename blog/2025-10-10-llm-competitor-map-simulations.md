@@ -31,6 +31,29 @@ Start by codifying your current landscape in a language that LLMs can easily und
 
 Once the baseline is set, you can generate competitor variants by toggling one assumption at a time. For example, you could run scenarios in which a hyperscaler partner decides to vertically integrate a component that you currently treat as a commodity. Another variant might assume that a startup is accelerating a custom platform toward the product stage faster than expected. Each run will yield an alternative map annotated with the competitor's likely doctrine choices—"Use appropriate methods," "Focus on high situational awareness," or "Challenge assumptions"—so that you can see which plays they would be likely to favour.
 
+### Wardley Map example — One change to a competitor scenario
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Analyst [0.96, 0.51]
+component Searchable calls [0.75, 0.51] label [12, 5]
+component Topic tagging [0.51, 0.33] label [-88, 25]
+component Transcription [0.42, 0.64] label [0, -15]
+component Cloud platform [0.16, 0.81] label [12, 5]
+
+Analyst -> Searchable calls
+Searchable calls -> Topic tagging
+Searchable calls -> Transcription
+Topic tagging -> Cloud platform
+Transcription -> Cloud platform
+
+evolve Topic tagging 0.68
+```
+
+Run the baseline with a specialist supplying topic tags. For the second run assume the cloud provider bundles tagging with transcription. Hold call volume and accuracy constant. Which customers would still pay separately for the specialist?
+
 ## Use LLMs like Monte Carlo engines
 
 Rather than asking for a single "best guess" map, create batches of 50-100 small disruptions. Vary demand growth, regulatory friction, or access to capital. Ask the model to rank each outcome by its plausibility and potential impact. Collate the results into a heatmap that shows which combinations recur. Patterns might reveal that in 40% of the runs, a competitor launches an open-standard gambit when ecosystem risk spikes, while only 5% of the runs suggest a frontal price war.

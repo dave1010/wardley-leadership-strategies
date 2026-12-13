@@ -126,6 +126,29 @@ mindmap
       Exit Strategies
 ```
 
+### Wardley Map example — One pass across two railways
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Commuter [0.96, 0.44]
+component Through ticket [0.75, 0.44] label [16, -6]
+component Fare sharing [0.52, 0.32] label [-84, -15]
+component Ticket scanners [0.41, 0.66] label [12, 5]
+component Ticket format [0.16, 0.35] label [-43, 24]
+
+Commuter -> Through ticket
+Through ticket -> Fare sharing
+Through ticket -> Ticket scanners
+Fare sharing -> Ticket format
+Ticket scanners -> Ticket format
+
+evolve Ticket format 0.78
+```
+
+Two rail operators can settle fares differently and still accept each other’s tickets. Agree on what the scanner reads first. The test is whether a third operator can join without negotiating a new format with each railway.
+
 ## 🗺️ **Real-World Examples**
 
 ### The Sony-Ericsson partnership (early 2000s)

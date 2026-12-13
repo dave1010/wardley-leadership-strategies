@@ -67,6 +67,28 @@ This is a high-risk, high-reward strategy for achieving sustained market leaders
 - **Shaping the Market:** The owner of the Tower can influence the direction and standards of the entire market.
 - **Strong Defensibility:** The Moat, built from network effects and the commoditization of complements, is very difficult for competitors to overcome.
 
+### Wardley Map example — Defending a dispatch service
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Courier [0.96, 0.46]
+component Paid return load [0.75, 0.46] label [16, -6]
+component Load matching [0.52, 0.31] label [-98, -15]
+component Route planner [0.42, 0.63] label [12, 5]
+component Carrier history [0.21, 0.35] label [12, 5]
+component Road data [0.07, 0.79] label [12, 5]
+
+Courier -> Paid return load
+Paid return load -> Load matching
+Paid return load -> Route planner
+Load matching -> Carrier history
+Route planner -> Road data
+```
+
+The exchange wants to become the place carriers find return loads. It can publish route planning tools cheaply while building a record of which carriers actually turn up. If carriers can take that history elsewhere, the exchange’s defence weakens.
+
 ## 🗺️ **Real-World Examples**
 
 ### Amazon Web Services (AWS)

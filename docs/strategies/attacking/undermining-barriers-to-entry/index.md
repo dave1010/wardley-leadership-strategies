@@ -68,6 +68,28 @@ This is a classic disruptive move. The key benefits are:
 - **Stimulating an Ecosystem:** By lowering a barrier, you can enable a whole new ecosystem of smaller players to emerge, creating a more dynamic and competitive market.
 - **Changing the Basis of Competition:** It can shift the focus of competition away from the incumbent's strength (e.g., a proprietary technology) to an area where the attacker is stronger (e.g., service, user experience, or business model).
 
+### Wardley Map example — Cutting the cost of a first shipment
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Small exporter [0.96, 0.59]
+component Overseas delivery [0.75, 0.59] label [12, 5]
+component Customs clearance [0.50, 0.39] label [0, 25]
+component Freight booking [0.40, 0.69] label [12, 5]
+component Compliance checks [0.16, 0.32] label [-65, 24]
+
+Small exporter -> Overseas delivery
+Overseas delivery -> Customs clearance
+Overseas delivery -> Freight booking
+Customs clearance -> Compliance checks
+
+evolve Compliance checks 0.73
+```
+
+A freight marketplace could offer reusable checks to every exporter. Compare the cost of sending a first parcel with the hundredth. A large remaining gap suggests another fixed cost still protects established shippers.
+
 ## 🗺️ **Real-World Examples**
 
 ### Google's Android vs. Apple's iOS

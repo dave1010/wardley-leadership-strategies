@@ -90,6 +90,27 @@ Strategic Divestment represents a profound "moving of pieces" as it literally re
 
 This makes Strategic Divestment a powerful gameplay for achieving clarity and accelerating progress on a map that has become overly complex or diversified.
 
+### Wardley Map example — Selling a print division
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Policyholder [0.96, 0.63]
+component Annual statement [0.75, 0.63] label [12, 5]
+component Account portal [0.47, 0.47] label [-96, -15]
+component Print fulfilment [0.42, 0.64] label [32, 5] (inertia)
+component Address register [0.16, 0.38] label [-55, 24]
+
+Policyholder -> Annual statement
+Annual statement -> Account portal
+Annual statement -> Print fulfilment
+Account portal -> Address register
+Print fulfilment -> Address register
+```
+
+A proposed sale includes the print division’s address register. Follow the portal’s dependency down the map before signing. The insurer needs its own copy and a way to keep changes in sync after the sale.
+
 ## 🗺️ **Real-World Examples**
 
 ### IBM’s PC Division Sale to Lenovo (2005)

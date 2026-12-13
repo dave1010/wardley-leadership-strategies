@@ -77,6 +77,27 @@ This gameplay fundamentally alters the competitive landscape. By bundling functi
 
 From a Wardley Mapping perspective, bundling, a primary mechanism for Platform Envelopment, represents a strategic decision to combine multiple distinct capabilities (components) into a single, integrated offering. This is more than a mere marketing tactic; it signifies a fundamental structural change to the value proposition. When components are bundled, they often experience a shift on the evolution axis, typically moving further right towards 'Product' or 'Commoditized' as they become a standard, expected part of a larger, integrated offering. This can also increase their visibility on the Y-axis if the bundle simplifies user interaction and makes previously disparate functionalities more accessible. Critically, bundling can strategically foreclose access for competitors to the individual components, thereby altering the competitive dynamics of the underlying capabilities. The strategic choice of which components to bundle and when is a deliberate action that directly manipulates the map's components and their perceived value and relationships. It is an act of strategic re-packaging and re-positioning of components on the map to gain a competitive advantage.
 
+### Wardley Map example — Meetings inside the calendar
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Team lead [0.96, 0.59]
+component Remote meeting [0.75, 0.59] label [12, 5]
+component Video call [0.47, 0.47] label [-65, 25]
+component Calendar invite [0.41, 0.66] label [12, 5]
+component Staff directory [0.16, 0.74] label [12, 5]
+
+Team lead -> Remote meeting
+Remote meeting -> Video call
+Remote meeting -> Calendar invite
+Video call -> Staff directory
+Calendar invite -> Staff directory
+```
+
+A calendar vendor can include a call link in every invitation because both services already use the staff directory. Check how many hosts still open a separate conferencing app when guests come from outside the company.
+
 ## 🗺️ **Real-World Examples**
 
 ### WeChat's Ecosystem Expansion

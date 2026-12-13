@@ -72,6 +72,29 @@ The goal is to eliminate friction (cost, licensing, integration) and create a fo
 - Foster a community and governance model
 - Ensure you have a business model that benefits from openness (e.g., services, higher-order offerings)
 
+### Wardley Map example — Opening a design file format
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Architect [0.96, 0.55]
+component Shared plans [0.75, 0.55] label [12, 5]
+component Clash detection [0.50, 0.36] label [-103, 25]
+component Design editor [0.42, 0.62] label [12, 5]
+component File format [0.16, 0.42] label [-36, 24]
+
+Architect -> Shared plans
+Shared plans -> Clash detection
+Shared plans -> Design editor
+Clash detection -> File format
+Design editor -> File format
+
+evolve File format 0.81
+```
+
+An editor vendor could publish its format and a suite of example files. If rival editors can round-trip a plan without losing dimensions, the vendor has a bigger market for its clash detection tool and less power to lock in editor sales.
+
 ## 🗺️ **Real-World Examples**
 
 ### Netscape/Mozilla

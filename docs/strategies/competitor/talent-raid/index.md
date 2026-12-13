@@ -71,6 +71,28 @@ A talent raid is valuable because it directly impacts a competitor's ability to 
 
 Talent Raid can be executed directly by hiring away a competitor's employees or indirectly through acquisitions or partnerships that bring talent in-house. It involves identifying key talent or teams within a competitor's organization, assessing their value, and then enticing them to join your organization. This often requires offering better compensation, career opportunities, or a more appealing work environment.
 
+### Wardley Map example — Who can tune a kiln
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Tile maker [0.96, 0.55]
+component Consistent colour [0.75, 0.55] label [12, 5]
+component Glaze recipes [0.52, 0.31] label [-92, -15]
+component Kiln controls [0.42, 0.63] label [12, 5]
+component Firing expertise [0.23, 0.28] label [12, 5]
+component Gas [0.06, 0.81] label [12, 5]
+
+Tile maker -> Consistent colour
+Consistent colour -> Glaze recipes
+Consistent colour -> Kiln controls
+Glaze recipes -> Firing expertise
+Kiln controls -> Gas
+```
+
+A rival hires the two specialists who adjust recipes for each clay batch. The kiln still runs, but the next change of supplier will reveal whether anyone else can reproduce the finish.
+
 ## 🗺️ **Real-World Examples**
 
 - **Apple and Tesla:** Apple and Tesla have notoriously traded talent, each looking to bolster their teams for electric cars and related technologies. In 2015, Tesla's CEO Elon Musk quipped that Apple was the "Tesla Graveyard" -- "If you don't make it at Tesla, you go work at Apple", in response to Apple hiring many ex-Tesla engineers. By 2018, Apple had poached at least 46 employees from Tesla in a single year, including key engineers for its secretive car project. This talent raid by Apple aimed to boost its own automotive initiative while undermining Tesla's. Losing dozens of experienced staff (some of whom had deep knowledge of Tesla's battery, software, and Autopilot systems) could slow Tesla's development and force them into a continuous recruitment and training mode. Conversely, Tesla has also raided Apple for talent in areas like user interface and chip design, hiring over 150 former Apple employees at one point. These raids indicate both companies see each other's talent as prime targets in the competition for electric and autonomous vehicle leadership.

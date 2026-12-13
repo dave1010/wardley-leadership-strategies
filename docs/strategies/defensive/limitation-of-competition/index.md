@@ -84,6 +84,27 @@ Limitation of Competition is the *umbrella* under which strategies like Defensiv
 - [Threat Acquisition](/strategies/defensive/threat-acquisition): Buying out potential threats
 - [Standards Game](/strategies/markets/standards-game): Making your approach the market norm, locking out alternatives
 
+### Wardley Map example — Who can sell a ticket?
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Concertgoer [0.96, 0.61]
+component Seat booking [0.75, 0.61] label [12, 5]
+component Resale site [0.50, 0.36] label [-74, 25]
+component Box office [0.41, 0.65] label [12, 5]
+component Venue inventory [0.16, 0.43] label [-54, 24]
+
+Concertgoer -> Seat booking
+Seat booking -> Resale site
+Seat booking -> Box office
+Resale site -> Venue inventory
+Box office -> Venue inventory
+```
+
+Two storefronts can give the impression of choice while one exclusive contract governs every seat. Check whether an independent seller can obtain inventory directly from the venue and set its own fees.
+
 ## 🗺️ **Real-World Examples**
 
 ### AT&T (Bell System) and US Telecom Regulation

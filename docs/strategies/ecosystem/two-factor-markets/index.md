@@ -65,6 +65,32 @@ This strategy is powerful because it can create a winner-take-all dynamic. The m
 - **High Barriers to Entry:** Once a platform achieves a critical mass of users on both sides, it becomes extremely difficult for a new entrant to compete.
 - **Scalability:** Successful two-sided markets can often scale to a massive size with relatively low marginal costs.
 
+### Wardley Map example — Getting a lesson booked
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Pupil [0.96, 0.33]
+anchor Tutor [0.96, 0.64]
+component Music lesson [0.75, 0.33] label [12, 5]
+component Paid teaching [0.75, 0.64] label [12, 5]
+component Tutor matching [0.52, 0.32] label [12, 5]
+component Lesson booking [0.42, 0.62] label [16, -6]
+component Available slots [0.18, 0.44] label [-48, 24]
+component Payments [0.06, 0.81] label [12, 5]
+
+Pupil -> Music lesson
+Music lesson -> Tutor matching
+Tutor -> Paid teaching
+Paid teaching -> Lesson booking
+Tutor matching -> Available slots
+Lesson booking -> Available slots
+Lesson booking -> Payments
+```
+
+A pupil wants a lesson and a tutor wants a paid hour. The two sides meet at the available slot. Subsidise tutors who list after-school hours and check whether more pupils book and more tutors return.
+
 ## 🗺️ **Real-World Examples**
 
 ### Uber / Lyft

@@ -48,6 +48,26 @@ A single left-to-right gradient hides the tension between efficiency and consist
 
 Examples: payment processing (commodity, high consequence) stays bounded with human-led fraud overrides, while static content delivery (commodity, low consequence) can be fully autonomous with exception alerts. Novel AI experiences (Genesis) remain guarded regardless of consequence to prevent premature delegation.
 
+### Wardley Map example — Two utilities with different permissions
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Shopper [0.96, 0.62]
+component Completed purchase [0.77, 0.62] label [16, -6]
+component Fraud review [0.58, 0.36] label [-44, 24]
+component Card payment [0.46, 0.76] label [-47, 24]
+component Receipt delivery [0.42, 0.89] label [0, 25]
+
+Shopper -> Completed purchase
+Completed purchase -> Fraud review
+Completed purchase -> Card payment
+Completed purchase -> Receipt delivery
+```
+
+A routine receipt can go out automatically. A disputed payment can require human approval even though both services sit on the right. Trace a disputed order back through fraud review to find the decision that needs an owner.
+
 ## Applying the gradient
 
 - **Portfolio steering.** When roadmap items appear, place them on the map and assign their initial autonomy band. This stops over-automation of risky Genesis experiments and prevents late-stage utilities from getting stuck in manual sign-off loops.

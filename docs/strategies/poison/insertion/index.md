@@ -63,6 +63,26 @@ This strategy allows you to:
 - Create uncertainty in rival decision-making.
 - Gain indirect control over market narratives and priorities.
 
+### Wardley Map example — Tracing a recommendation to its source
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Product lead [0.96, 0.46]
+component Investment decision [0.75, 0.46] label [16, -6]
+component Adviser report [0.52, 0.32] label [-93, 25]
+component Customer interviews [0.42, 0.62] label [12, 5]
+component Sponsored research [0.16, 0.41] label [12, 5]
+
+Product lead -> Investment decision
+Investment decision -> Adviser report
+Investment decision -> Customer interviews
+Adviser report -> Sponsored research
+```
+
+A supposedly independent adviser recommends an expensive integration that benefits a rival. Trace the report to its sponsor and compare the recommendation with unprompted customer requests before committing the team.
+
 ## 🗺️ **Real-World Examples**
 
 ### Reverse Mentoring in Tech

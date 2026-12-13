@@ -11,21 +11,27 @@ This evolution means every component has a history and a future. Knowing that ch
 
 Everything evolves: AI and automation capability is no exception. It’s diffusing from novel prototypes to industrialised utilities, with agents following the same product-to-commodity trajectory.
 
-## 🗺️ **Wardley Map Example**
+## 🗺️ **Wardley Map Example — An assistant’s moving parts**
 
 ```mermaid
 wardley-beta
-title Everything Evolves
+size [760, 440]
 
-anchor User [0.95, 0.82]
-component Differentiated AI Assistant [0.72, 0.42] (build)
-component LLM Platform [0.48, 0.66] (buy)
-component Cloud Compute [0.26, 0.86] (market)
+anchor Paralegal [0.96, 0.46]
+component Case summary [0.77, 0.46] label [12, 5]
+component Drafting assistant [0.59, 0.34] label [-116, 25]
+component Citation checks [0.52, 0.55] label [12, 5]
+component Language model [0.32, 0.64] label [-112, 25]
+component Cloud compute [0.10, 0.85] label [12, 5]
 
-User -> Differentiated AI Assistant
-Differentiated AI Assistant -> LLM Platform
-LLM Platform -> Cloud Compute
+Paralegal -> Case summary
+Case summary -> Drafting assistant
+Case summary -> Citation checks
+Drafting assistant -> Language model
+Language model -> Cloud compute
 
-evolve Differentiated AI Assistant 0.60
-evolve LLM Platform 0.80
+evolve Drafting assistant 0.61
+evolve Language model 0.82
 ```
+
+A firm builds its own drafting assistant on a commercial model. As suppliers converge on similar interfaces, the firm can test several models against the same case files. Buying an entire assistant becomes a separate decision once products handle the firm’s citation checks.

@@ -6,6 +6,27 @@ Supply shocks are inevitable; the organisations that thrive turn mapping insight
 
 Begin with a Wardley Map that traces the entire flow from raw inputs to customer outcomes. Highlight components with single points of failure or lead times that dwarf customer tolerance. Classify suppliers by evolution stage: genesis partners demand joint exploration, while commodity vendors should be interchangeable. This visual clarity reveals where concentration risk hides behind otherwise healthy metrics.
 
+### Wardley Map example — Two suppliers and one point of failure
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Machine operator [0.96, 0.57]
+component Replacement part [0.75, 0.57] label [12, 5]
+component Local foundry [0.50, 0.37] label [-90, 25]
+component Import supplier [0.42, 0.61] label [12, 5]
+component Casting mould [0.16, 0.48] label [-48, 24]
+
+Machine operator -> Replacement part
+Replacement part -> Local foundry
+Replacement part -> Import supplier
+Local foundry -> Casting mould
+Import supplier -> Casting mould
+```
+
+Ask both suppliers where they get their castings. If they depend on the same mould, run the next exercise with that mould unavailable. Time how long it takes to qualify a replacement against the operator’s maximum tolerable stoppage.
+
 ## 🔀 **Rebalance Power Dynamics Intentionally**
 
 Apply [Buyer-Supplier Power](/strategies/markets/buyer-supplier-power) to negotiate from a position of insight rather than fear. Where suppliers dominate, increase optionality: cultivate alternate vendors, invest in automation, or redesign the product so that a bespoke part becomes a utility. Where you hold leverage, avoid complacency by offering long-term commitments tied to performance metrics that reinforce mutual resilience.

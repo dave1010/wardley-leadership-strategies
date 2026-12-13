@@ -90,6 +90,28 @@ It’s about **identifying what’s ready to be commoditised**, and building eff
 
 Then execute against that. The press release becomes a forcing function for evolutionary acceleration, team alignment, and strategic focus.
 
+### Wardley Map example — A refund before leaving the shop
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Shopper [0.96, 0.41]
+component Immediate refund [0.75, 0.41] label [16, -6]
+component Return approval [0.52, 0.31] label [-107, 25]
+component Card refund [0.41, 0.66] label [12, 5]
+component Receipt lookup [0.12, 0.62] label [-50, 24]
+component Bank settlement [0.06, 0.81] label [12, 5]
+
+Shopper -> Immediate refund
+Immediate refund -> Return approval
+Immediate refund -> Card refund
+Return approval -> Receipt lookup
+Card refund -> Bank settlement
+```
+
+Try writing “The money is back in your account before you leave.” The shop controls approval but the bank controls settlement. Change the promise to immediate confirmation or secure a payment service that can meet the original claim.
+
 ## 🗺️ **Real-World Examples**
 
 ### Amazon

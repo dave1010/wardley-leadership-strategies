@@ -6,6 +6,26 @@ Disruptors thrive by moving faster than incumbents can respond. This handbook te
 
 Start with a Wardley Map that highlights the incumbent's moat. Is it regulatory capture, capital intensity, or proprietary data? Analyse where the moat depends on components that are sliding toward commoditisation. Look for ways to erode switching costs: open standards, price transparency, or superior interoperability. Prototype a counter-position that delivers the same user outcome while eliminating friction. If the incumbent relies on closed IP, consider pairing with [Open Approaches](/strategies/accelerators/open-approaches) or [Tech Drops](/strategies/competitor/tech-drops) to reset expectations. Document your attack narrative so that partners, investors, and early adopters can see how the barrier will crumble.
 
+### Wardley Map example — The barrier behind a delivery promise
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Shopkeeper [0.96, 0.52]
+component Weekend delivery [0.75, 0.52] label [12, 5]
+component Depot access [0.51, 0.34] label [-91, -15]
+component Route planning [0.41, 0.65] label [12, 5]
+component Sorting contracts [0.16, 0.38] label [12, 5]
+
+Shopkeeper -> Weekend delivery
+Weekend delivery -> Depot access
+Weekend delivery -> Route planning
+Depot access -> Sorting contracts
+```
+
+An entrant can buy planning software on the same terms as the incumbent. Trial shared sorting with an independent depot before leasing a fleet. The result tells you which locations are worth securing first.
+
 ## 🚀 **Stage the Land Grab**
 
 With the barrier weakening, plan a decisive Land Grab. Identify the scarce assets you must secure before others react—distribution channels, critical suppliers, developer mindshare, or regulatory approvals. Sequence moves on the map: which components must industrialise first, and which can follow once momentum builds? Invest ahead of demand where conviction is high, even if the P&L will suffer temporarily. Use narrative warfare to signal inevitability: publish roadmaps, showcase anchor customers, and demonstrate how your platform will become the default. Tie your efforts to [Weak Signal Horizon](/strategies/positional/weak-signal-horizon) sensing so you can pivot if early feedback contradicts your thesis.

@@ -73,6 +73,29 @@ Used effectively, artificial competition offers multiple layers of strategic ben
 
 This is about **shaping the environment in which decisions are made**. Skilled leaders use this strategy to create optionality, reduce volatility, and consolidate advantage
 
+### Wardley Map example — Two quotes from one owner
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Tenant [0.96, 0.63]
+component Broadband contract [0.77, 0.63] label [12, 5]
+component Budget brand [0.57, 0.41] label [-90, -15]
+component Premium brand [0.49, 0.67] label [12, 5]
+component Pricing office [0.32, 0.39] label [-86, 25]
+component Network access [0.10, 0.79] label [12, 5]
+
+Tenant -> Broadband contract
+Broadband contract -> Budget brand
+Broadband contract -> Premium brand
+Budget brand -> Pricing office
+Premium brand -> Pricing office
+Pricing office -> Network access
+```
+
+Both brands use the same wholesale network, as independent rivals might. The telling link is the shared office setting both prices. Check who can authorise a discount before counting the quotes as independent bids.
+
 ## 🗺️ **Real-World Examples**
 
 ### MediaMarkt and Saturn

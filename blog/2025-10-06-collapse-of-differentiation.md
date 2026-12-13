@@ -30,6 +30,28 @@ Design, engineering, testing, and deployment used to define the product era of s
 
 In mapping terms, components that once felt unique are now migrating to the far right of the map at machine speed. The doctrine of differentiation becomes a vanity project when AI-assisted teams can replicate your surface features before your launch announcement has even finished trending.
 
+### Wardley Map example — What a rival can copy by Friday
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Dispatcher [0.96, 0.52]
+component Fewer missed drops [0.75, 0.52] label [12, 5]
+component Access instructions [0.51, 0.35] label [-64, 24]
+component Route display [0.43, 0.58] label [-91, 25]
+component Map tiles [0.16, 0.79] label [12, 5]
+
+Dispatcher -> Fewer missed drops
+Fewer missed drops -> Access instructions
+Fewer missed drops -> Route display
+Route display -> Map tiles
+
+evolve Route display 0.81
+```
+
+A competitor can reproduce a route display using the same mapping service. It still needs to know that the loading entrance closes at four. Compare failed deliveries before and after sharing those details with drivers.
+
 ## 2. The mirage of standing out
 
 For two decades, the mantra was "be different." This worked when design systems, infrastructure, and data pipelines were still maturing. Today, AI has eroded that buffer. Assistants can clone your elegant flow or novel pricing model as soon as it becomes visible. Creativity is not dead, but it needs to live further to the left on the map, where uncertainty and exploration still exist. Differentiation is a contextual doctrine: it's powerful at the genesis edge, but wasteful once components become commodities.

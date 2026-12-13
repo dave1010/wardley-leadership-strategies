@@ -6,6 +6,28 @@ AI promises step-change performance, but unmanaged hype burns capital and trust.
 
 Resist the urge to automate everything at once. Map the customer journey and internal workflows to spot high-friction steps where AI can relieve cognitive load. Launch tightly scoped proofs of value using [Experimentation](/strategies/attacking/experimentation): define success metrics, capture qualitative feedback, and sunset trials that fail to deliver. Keep experiments in the differentiating zone until reliability is proven.
 
+### Wardley Map example — Where to trial a support assistant
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Support agent [0.96, 0.54]
+component Correct reply [0.75, 0.54] label [12, 5]
+component Policy interpretation [0.55, 0.22] label [-132, 25]
+component Ticket search [0.42, 0.64] label [12, 5]
+component Language model [0.10, 0.68] label [-56, 24]
+component Document storage [0.06, 0.81] label [12, 5]
+
+Support agent -> Correct reply
+Correct reply -> Policy interpretation
+Correct reply -> Ticket search
+Policy interpretation -> Language model
+Ticket search -> Document storage
+```
+
+Start with a sample of closed tickets. Compare the assistant’s policy decisions with the outcomes agents approved. If the assistant consistently retrieves the wrong policy, invest in search before paying for a larger model.
+
 ## 🎯 **Channel Investment Deliberately**
 
 Hype attracts scattershot funding. Apply [Directed Investment](/strategies/attacking/directed-investment) to concentrate resources on experiments that show signal. Fund shared platforms—feature stores, governance tooling, data pipelines—that multiple teams can reuse. Pair investment decisions with map reviews so you can see whether you're building new differentiators or accidentally reinventing commodities that vendors already provide.

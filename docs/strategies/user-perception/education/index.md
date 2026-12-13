@@ -67,6 +67,26 @@ In essence, education is using truthful information and training to create deman
 
 Education can shift user expectations, reduce resistance, and accelerate adoption. It can also inoculate against competitor FUD or, if poorly executed, inadvertently benefit competitors.
 
+### Wardley Map example — Teaching the first reconciliation
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Treasurer [0.96, 0.59]
+component Balanced accounts [0.75, 0.59] label [12, 5]
+component Exception handling [0.51, 0.35] label [-64, 24] (inertia)
+component Bank import [0.41, 0.67] label [12, 5]
+component Transaction feed [0.16, 0.78] label [12, 5]
+
+Treasurer -> Balanced accounts
+Balanced accounts -> Exception handling
+Balanced accounts -> Bank import
+Bank import -> Transaction feed
+```
+
+A bank can teach volunteers how to resolve a duplicate payment using a sample statement. Watch whether they can close the next month unaided. Repeating the import demo would leave the hardest part untouched.
+
 ## 🗺️ **Real-World Examples**
 
 ### European banks' online security campaigns

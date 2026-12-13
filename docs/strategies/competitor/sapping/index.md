@@ -64,6 +64,30 @@ Sapping works by exploiting the limitations of a competitor's resources and atte
 
 Sapping is most effective when the attacker has superior resources or agility compared to the competitor. It is often used by larger or more diversified companies against narrower ones. The goal is to create a situation where the competitor cannot cope with the volume of challenges.
 
+### Wardley Map example — One engineering team on three fronts
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Merchant [0.96, 0.58]
+component Online sales [0.75, 0.58] label [12, 5]
+component Local checkout [0.52, 0.30] label [-100, 25]
+component New currencies [0.46, 0.49] label [-103, -15]
+component Mobile orders [0.41, 0.67] label [12, 5]
+component Order engine [0.16, 0.40] label [-44, 24]
+
+Merchant -> Online sales
+Online sales -> Local checkout
+Online sales -> New currencies
+Online sales -> Mobile orders
+Local checkout -> Order engine
+New currencies -> Order engine
+Mobile orders -> Order engine
+```
+
+A rival rolls out all three features in one quarter. Each response needs the same small order engine team. Before matching the releases, check which missing feature actually costs renewals.
+
 ## 🗺️ **Real-World Examples**
 
 - **Microsoft in the 1990s (Multi-Front Attack):** Microsoft competed on many fronts in the mid-1990s, including browsers (vs. Netscape), programming platforms (Java vs. Windows APIs), personal devices (vs. Sony/Palm), and enterprise software (vs. IBM/Novell). Microsoft's resources allowed it to link its attacks, such as Windows + Office integration against Netscape and Lotus/WordPerfect. An antitrust finding noted Microsoft's campaign against "middleware threats" like Netscape and Java, which "raised its rivals' costs, and ultimately, effectively eliminated Netscape as a platform threat" while weakening Sun's Java momentum. By opening simultaneous battles (browser, middleware, applications), Microsoft sapped competitors' abilities to mount a unified response.

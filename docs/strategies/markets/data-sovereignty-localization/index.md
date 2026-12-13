@@ -55,6 +55,29 @@ Data sovereignty and localization is a market strategy that treats the residency
 
 Data localization turns infrastructure geography into a market differentiator. It can create regional moats, shift bargaining power toward providers who can operate locally, and encourage ecosystems of regional partners, auditors, and cloud alliances. Over time, localized processing can become a default expectation, forcing competitors to re-architect or exit markets.
 
+### Wardley Map example — Where copies of records travel
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Council officer [0.96, 0.58]
+component Case records [0.77, 0.58] label [12, 5]
+component Case search [0.57, 0.42] label [-84, 25]
+component Backup service [0.49, 0.66] label [12, 5]
+component Search index [0.32, 0.55] label [-87, 25]
+component Cloud storage [0.10, 0.82] label [12, 5]
+
+Council officer -> Case records
+Case records -> Case search
+Case records -> Backup service
+Case search -> Search index
+Backup service -> Cloud storage
+Search index -> Cloud storage
+```
+
+A supplier offers local storage, yet its search index contains names and its backups cross borders. Trace both paths and demonstrate a restore within the permitted region before bidding for a residency-sensitive contract.
+
 ## 🗺️ **Real-World Examples**
 
 ### Regional cloud zones in regulated markets

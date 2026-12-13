@@ -64,6 +64,28 @@ In a constantly evolving market, the inability to change is a death sentence. Pr
 - **Prevents Self-Destruction:** It is the primary defense against the complacency that often comes with success.
 - **Creates Competitive Advantage:** An organization that is good at managing its own inertia can outmaneuver competitors who are stuck in their old ways.
 
+### Wardley Map example — Moving away from installed software
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Accountant [0.96, 0.59]
+component Payroll run [0.75, 0.59] label [12, 5]
+component Payroll rules [0.50, 0.36] label [-41, 24]
+component Hosted payroll [0.42, 0.61] label [-48, 24]
+component Sales contract [0.27, 0.41] label [32, 5] (inertia)
+
+Accountant -> Payroll run
+Payroll run -> Payroll rules
+Payroll run -> Hosted payroll
+Payroll run -> Sales contract
+
+evolve Hosted payroll 0.84
+```
+
+A vendor can offer hosted payroll long before its sales team wants to sell it. Credit renewals towards commission and compare migration rates across teams. If they stay flat, check which local payroll rules still need manual work.
+
 ## 🗺️ **Real-World Examples**
 
 ### Netflix's Pivot to Streaming

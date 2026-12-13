@@ -83,6 +83,29 @@ ILC is a strategy for out-maneuvering competitors by learning and adapting faste
 - **Market Leadership:** By commoditizing emerging standards, you can prevent competitors from gaining a foothold and solidify your position as the market leader.
 - **Ecosystem Value:** A successful ILC strategy creates a vibrant ecosystem where third parties can still build successful businesses on the new, commoditized components.
 
+### Wardley Map example — From plug-in to platform service
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Shopkeeper [0.96, 0.58]
+component International sales [0.75, 0.58] label [12, 5]
+component Currency conversion [0.36, 0.39] label [-137, 25]
+component Local promotions [0.56, 0.19] label [-114, 25]
+component Store platform [0.16, 0.67] label [12, 5]
+
+Shopkeeper -> International sales
+International sales -> Currency conversion
+International sales -> Local promotions
+Currency conversion -> Store platform
+Local promotions -> Store platform
+
+evolve Currency conversion 0.78
+```
+
+Merchants build conversion plug-ins on the store platform. Repeated installations across unrelated shops tell the operator what to offer as a metered service. Watch for new promotion tools that use it and for developers who leave after losing their sales.
+
 ## 🗺️ **Real-World Examples**
 
 ### Amazon Web Services (AWS)

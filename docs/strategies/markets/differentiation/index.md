@@ -55,6 +55,28 @@ The goal of differentiation is to create a competitive advantage that is not bas
 - **Create a defensible market position:** Genuine differentiation can be difficult for competitors to copy, creating a moat around your business.
 - **Avoid competing on price:** In commoditized markets, competition is brutal and margins are thin. Differentiation allows you to compete on value, not just cost.
 
+### Wardley Map example — A route a wheelchair user can trust
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Traveller [0.96, 0.41]
+component Accessible route [0.75, 0.41] label [16, -6]
+component Lift outage forecast [0.55, 0.21] label [-128, 25]
+component Journey planner [0.41, 0.67] label [12, 5]
+component Station reports [0.20, 0.36] label [12, 5]
+component Timetable data [0.06, 0.80] label [12, 5]
+
+Traveller -> Accessible route
+Accessible route -> Lift outage forecast
+Accessible route -> Journey planner
+Lift outage forecast -> Station reports
+Journey planner -> Timetable data
+```
+
+Most planners can compute the fastest route. Test whether travellers will take a longer route when a forecast flags an unreliable lift. Measure journeys completed without assistance before investing in more forecasts.
+
 ## 🗺️ **Real-World Examples**
 
 ### Dyson Vacuum Cleaners

@@ -74,6 +74,28 @@ First Movers can shape market standards, set cost curves, and build customer loy
 3. Engage partners and consortia to adopt your standards.
 4. Invest heavily in marketing, distribution, and operational capacity.
 
+### Wardley Map example — Making address checks available on demand
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Retailer [0.96, 0.58]
+component Fewer failed deliveries [0.75, 0.58] label [12, 5]
+component Address checks [0.51, 0.33] label [-106, 25]
+component Parcel tracking [0.42, 0.62] label [12, 5]
+component Postal records [0.16, 0.46] label [12, 5]
+
+Retailer -> Fewer failed deliveries
+Fewer failed deliveries -> Address checks
+Fewer failed deliveries -> Parcel tracking
+Address checks -> Postal records
+
+evolve Address checks 0.81
+```
+
+The first firm to turn bespoke address cleaning into a metered lookup can get its interface built into checkout software. Count integrations still in use after a second provider offers cheaper checks.
+
 ## 🗺️ **Real-World Examples**
 
 ### IBM PC (1981)

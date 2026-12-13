@@ -68,6 +68,27 @@ This tactic transfers capex risk to someone else while you buy time to modernise
 - Free internal resources for building the future.
 - Buy time without being trapped by past systems.
 
+### Wardley Map example — Retiring a billing system
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Customer [0.96, 0.65]
+component Accurate invoice [0.75, 0.65] label [12, 5]
+component Legacy billing [0.51, 0.34] label [-91, 25] (inertia)
+component Hosted billing [0.41, 0.67] label [12, 5]
+component Meter history [0.16, 0.42] label [-44, 24]
+
+Customer -> Accurate invoice
+Accurate invoice -> Legacy billing
+Accurate invoice -> Hosted billing
+Legacy billing -> Meter history
+Hosted billing -> Meter history
+```
+
+A contractor keeps legacy billing running while accounts move to the hosted service. Put the final export of meter history into the contract. The exit test is whether staff can resolve a disputed old bill after the contractor leaves.
+
 ## 🗺️ **Real-World Examples**
 
 ### Telecom Legacy Infrastructure Outsourcing
