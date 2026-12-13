@@ -81,7 +81,8 @@
     "qs": "6.17.1",
     "serialize-javascript": "7.1.4",
     "sockjs": {
-      "uuid": "11.1.1"
+      "uuid": "11.1.1",
+      "websocket-driver": "0.8.3"
     },
     "test-exclude": {
       "minimatch": "11.0.13"
