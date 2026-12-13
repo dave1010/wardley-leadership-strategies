@@ -1,7 +1,7 @@
 ---
 title: Instrumenting for Surprise
 description: How to spot what an AI agent has missed, from forecasts that go wrong to users who quietly disappear.
-date: '2026-11-30T23:28:00'
+date: '2026-12-13'
 tags:
   - ai-and-leadership
   - ai
