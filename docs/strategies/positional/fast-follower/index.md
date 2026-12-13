@@ -72,6 +72,28 @@ Employing the Fast Follower strategy reduces the uncertainty and risks of being 
 3. Design a value proposition that addresses those gaps.
 4. Mobilise resources for rapid development, testing, and launch.
 
+### Wardley Map example — Entering after the first costly rollout
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Shop owner [0.96, 0.59]
+component Mobile checkout [0.75, 0.59] label [12, 5]
+component Staff workflow [0.53, 0.28] label [-47, 24]
+component Card reader [0.36, 0.44] label [-80, 25]
+component Payment network [0.16, 0.79] label [12, 5]
+
+Shop owner -> Mobile checkout
+Mobile checkout -> Staff workflow
+Mobile checkout -> Card reader
+Card reader -> Payment network
+
+evolve Card reader 0.73
+```
+
+The pioneer paid to certify its own reader. A follower can wait for certified readers to reach distributors, then spend its launch budget on faster staff training. Check how many shops are already tied to exclusive contracts before waiting another quarter.
+
 ## 🗺️ **Real-World Examples**
 
 ### Facebook News Feed

@@ -89,6 +89,27 @@ gitGraph
 
 Experimentation accelerates learning and surfaces options that can become future advantages. It nurtures a culture of curiosity and continuous improvement.
 
+### Wardley Map example — Testing a quieter check-in
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Hotel guest [0.96, 0.54]
+component Fast check in [0.75, 0.54] label [12, 5]
+component Voice key request [0.55, 0.22] label [-118, 25]
+component Key collection [0.50, 0.39] label [21, 4]
+component Booking system [0.16, 0.67] label [12, 5]
+
+Hotel guest -> Fast check in
+Fast check in -> Voice key request
+Fast check in -> Key collection
+Voice key request -> Booking system
+Key collection -> Booking system
+```
+
+A hotel can test voice requests with a receptionist handling key collection. Keep the booking system unchanged and compare queue times with guests who go straight to the desk. A faster request may just move the queue.
+
 ## 🗺️ **Real-World Examples**
 
 ### Lockheed Martin's Skunk Works

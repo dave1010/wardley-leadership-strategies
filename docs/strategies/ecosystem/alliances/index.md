@@ -67,6 +67,27 @@ Key principles for effective alliances:
 
 Alliances are particularly effective as ecosystem plays, allowing collective action in environments of high uncertainty or where first-mover advantage matters.
 
+### Wardley Map example — A single connection guarantee
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Passenger [0.96, 0.54]
+component Protected transfer [0.75, 0.54] label [12, 5]
+component Rail rebooking [0.50, 0.39] label [0, 25]
+component Airline rebooking [0.42, 0.64] label [12, 5]
+component Delay agreement [0.16, 0.34] label [-57, 24]
+
+Passenger -> Protected transfer
+Protected transfer -> Rail rebooking
+Protected transfer -> Airline rebooking
+Rail rebooking -> Delay agreement
+Airline rebooking -> Delay agreement
+```
+
+A railway and airline could promise a replacement flight after a late train. Their agreement must say who pays for the last seat on the next flight. Sharing timetables alone leaves that decision to a stranded passenger.
+
 ## 🗺️ **Real-World Examples**
 
 ### Star Alliance (airlines)

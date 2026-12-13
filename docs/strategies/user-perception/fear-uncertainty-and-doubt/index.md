@@ -61,6 +61,26 @@ FUD leverages negative messaging—often subtle insinuations—to exploit custom
 - Use insinuation and ambiguity rather than direct falsehoods.
 - Disseminate through informal channels or proxies for plausible deniability.
 
+### Wardley Map example — A warning about lost archives
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Archivist [0.96, 0.58]
+component Searchable records [0.75, 0.58] label [12, 5]
+component Archive migration [0.50, 0.38] label [-116, 25] (inertia)
+component Search service [0.42, 0.64] label [12, 5]
+component Format conversion [0.16, 0.43] label [12, 5]
+
+Archivist -> Searchable records
+Searchable records -> Archive migration
+Searchable records -> Search service
+Archive migration -> Format conversion
+```
+
+An incumbent warns that moving will destroy years of annotations. Ask the challenger to convert a representative sample and compare the annotations record by record. The test turns a vague fear into a specific migration cost.
+
 ## 🗺️ **Real-World Examples**
 
 ### IBM's "Nobody ever got fired..."

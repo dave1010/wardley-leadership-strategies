@@ -172,3 +172,23 @@ article a[href^='http']::after {
   line-height: 0;
   margin-left: 0.2em;
 }
+
+/* Keep Wardley labels legible where dependency lines meet stage boundaries. */
+.wardley-map .wardley-node-label,
+.wardley-map .wardley-stage-label {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  paint-order: stroke;
+  stroke: var(--ifm-background-color);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+/* Mermaid uses black for anchors and stage dividers even in dark mode. */
+.wardley-map .wardley-node--anchor text {
+  fill: var(--ifm-font-color-base);
+}
+
+.wardley-map .wardley-stages line {
+  stroke: var(--ifm-color-emphasis-600);
+}

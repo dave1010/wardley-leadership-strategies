@@ -104,6 +104,29 @@ While both strategies involve breaking down existing structures, their intent, s
 | **Output** | Leaner, more focused legacy system or components reused internally | New business models, external repositioning, new ecosystems |
 | **Map Impact** | Some re-linking, movement of components, internal value realisation | Major map redraw: new components, new dependencies, exposure to new actors |
 
+### Wardley Map example — Rebuilding a travel package
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Traveller [0.96, 0.46]
+component Accessible trip [0.75, 0.46] label [16, -6]
+component Access checks [0.52, 0.31] label [-50, 24]
+component Hotel booking [0.42, 0.63] label [-92, 25]
+component Rail booking [0.39, 0.72] label [12, 5]
+component Payment service [0.16, 0.81] label [12, 5]
+
+Traveller -> Accessible trip
+Accessible trip -> Access checks
+Accessible trip -> Hotel booking
+Accessible trip -> Rail booking
+Hotel booking -> Payment service
+Rail booking -> Payment service
+```
+
+A travel firm could split its reservation system into separately purchasable services. Combine rail and hotel bookings around a single check that the route from platform to room is step free. One inaccessible transfer spoils the whole package.
+
 ## 🗺️ **Real-World Examples**
 
 ### Telco Disaggregation

@@ -73,6 +73,27 @@ Anticipating change before it becomes mainstream provides crucial lead time for 
 3. Prioritise high-impact signals and eliminate noise.
 4. Translate insights into hypotheses and small-scale experiments.
 
+### Wardley Map example — An unexpected use for weather data
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Vineyard manager [0.96, 0.42]
+component Frost protection [0.75, 0.42] label [16, -6]
+component Bud risk model [0.57, 0.17] label [-99, 25]
+component Weather alerts [0.41, 0.65] label [12, 5]
+component Temperature feed [0.16, 0.73] label [12, 5]
+
+Vineyard manager -> Frost protection
+Frost protection -> Bud risk model
+Frost protection -> Weather alerts
+Bud risk model -> Temperature feed
+Weather alerts -> Temperature feed
+```
+
+A weather provider notices a handful of growers repeatedly exporting readings just before dawn. Ask what they do next. Independent attempts to predict bud damage would justify a small trial before funding a vineyard product.
+
 ## 🗺️ **Real-World Examples**
 
 ### Netflix’s Streaming Pivot

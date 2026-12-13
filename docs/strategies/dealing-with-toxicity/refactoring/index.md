@@ -47,6 +47,27 @@ Purpose: *reduce losses and integrate leftover value* into the organization in a
 
 Key principles: identify components (people, tech, processes) that can be useful elsewhere. For example, maybe the product is dead but the underlying database could support another service, or the team can be moved to a different project with slight retraining. By refactoring, you gradually wind down the old structure while not wasting everything.
 
+### Wardley Map example — Separating fares from ticket printers
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Passenger [0.96, 0.60]
+component Correct fare [0.75, 0.60] label [12, 5]
+component Discount rules [0.50, 0.36] label [-95, -15]
+component Ticket printer [0.41, 0.65] label [32, 5] (inertia)
+component Station software [0.16, 0.32] label [-54, 24] (inertia)
+
+Passenger -> Correct fare
+Correct fare -> Discount rules
+Correct fare -> Ticket printer
+Discount rules -> Station software
+Ticket printer -> Station software
+```
+
+A railway wants to replace obsolete printers. Pull the discount rules out of the station software and replay last month’s journeys against both versions. Once the fares match, the rules can serve the mobile app even after the printers go.
+
 ## 🗺️ **Real-World Examples**
 
 ### Software/Tech

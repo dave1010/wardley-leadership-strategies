@@ -8,23 +8,28 @@ No strategy lives in a vacuum. Moves by rivals alter the landscape and force you
 
 Competitors’ actions will change the game: Early movers who industrialise their operating model will reshape the landscape for everyone else.
 
-## 🗺️ **Wardley Map Example**
+## 🗺️ **Wardley Map Example — When a platform bundles search**
 
 ```mermaid
 wardley-beta
-title Competitors Change the Game
+size [760, 440]
 
-anchor User [0.95, 0.84]
-component Our Offer [0.76, 0.56] (build)
-component Competitor Utility Platform [0.68, 0.92] (market)
-component Shared Data Sources [0.40, 0.78] (buy)
+anchor Librarian [0.96, 0.53]
+component Find a passage [0.75, 0.53] label [12, 5]
+component Archive indexing [0.51, 0.34] label [-110, 25]
+component Document search [0.42, 0.61] label [0, -15]
+component Hosting platform [0.16, 0.73] label [12, 5]
 
-User -> Our Offer
-Our Offer -> Competitor Utility Platform
-Our Offer -> Shared Data Sources
+Librarian -> Find a passage
+Find a passage -> Archive indexing
+Find a passage -> Document search
+Archive indexing -> Hosting platform
+Document search -> Hosting platform
 
-evolve Competitor Utility Platform 0.96
+evolve Document search 0.82
 ```
+
+A rival hosting platform starts including document search in its basic fee. An independent search vendor could test whether libraries will still pay for specialist indexing of handwritten collections before matching the price.
 
 ## 🔀 Related Strategies
 

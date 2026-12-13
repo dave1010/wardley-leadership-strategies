@@ -76,6 +76,26 @@ Applying Creating Constraints can:
 - **Sustainable enforcement:** Ensure you can maintain the constraint over time.
 - **Legal and ethical compliance:** Balance aggressive tactics with regulatory and reputational risks.
 
+### Wardley Map example — A new approval step
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Homeowner [0.96, 0.57]
+component Solar monitoring [0.75, 0.57] label [12, 5]
+component Installer app [0.48, 0.45] label [12, 5]
+component Inverter [0.40, 0.68] label [12, 5]
+component Vendor approval [0.16, 0.32] label [12, 5]
+
+Homeowner -> Solar monitoring
+Solar monitoring -> Installer app
+Solar monitoring -> Inverter
+Installer app -> Vendor approval
+```
+
+A manufacturer introduces a requirement for its signature on every installer app. The approval queue now caps the number of installers who can enter the market. Ask whether independent certification could provide equivalent safety without giving one competitor a veto.
+
 ## 🗺️ **Real-World Examples**
 
 ### Historical Example: De Beers and the Diamond Supply

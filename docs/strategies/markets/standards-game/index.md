@@ -63,6 +63,28 @@ The Standards Game is the deliberate effort to establish your technology, proces
 4. Maintain and evolve the standard so others depend on your guidance and updates.
 5. Provide tooling, certification, or compatibility programs to keep participants aligned.
 
+### Wardley Map example — The connector everyone specifies
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Cyclist [0.96, 0.60]
+component Battery replacement [0.75, 0.60] label [12, 5]
+component Battery connector [0.50, 0.39] label [0, 25]
+component Battery cells [0.42, 0.64] label [12, 5]
+component Compliance tests [0.16, 0.32] label [12, 5]
+
+Cyclist -> Battery replacement
+Battery replacement -> Battery connector
+Battery replacement -> Battery cells
+Battery connector -> Compliance tests
+
+evolve Battery connector 0.79
+```
+
+A bike maker publishes its connector dimensions and persuades repair shops to stock compatible packs. Check who controls the compliance tests. A widely adopted connector can still leave every pack maker dependent on a single approval body.
+
 ## 🗺️ **Real-World Examples**
 
 ### USB and universal compatibility

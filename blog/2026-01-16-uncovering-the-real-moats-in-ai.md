@@ -33,6 +33,28 @@ If structural moats are about walls, ecosystem moats are about pull. They make y
 
 This gravity is amplified by a strong **Brand and Narrative**. In a world of synthetic media and algorithmic noise, a trusted brand becomes a beacon for users, a heuristic for quality and safety. This is more than just good [Brand and Marketing](/strategies/user-perception/brand-and-marketing); it is a user-perception moat that generates loyalty beyond features. When users trust your brand, they are more likely to integrate your tools deeply into their workflows, further strengthening your position.
 
+### Wardley Map example — Can a rival rent the same advantage?
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Translator [0.96, 0.53]
+component Accurate terminology [0.75, 0.53] label [12, 5]
+component Client corrections [0.50, 0.38] label [-116, -15]
+component Translation model [0.40, 0.68] label [12, 5]
+component Review rights [0.19, 0.42] label [12, 5]
+component Compute [0.06, 0.80] label [12, 5]
+
+Translator -> Accurate terminology
+Accurate terminology -> Client corrections
+Accurate terminology -> Translation model
+Client corrections -> Review rights
+Translation model -> Compute
+```
+
+Give two services the same model. One has permission to reuse a client’s accepted corrections across projects. Check how often the client has to correct the same term twice. If both services improve equally, the supposed advantage needs another explanation.
+
 ## 3. Execution Moats: Winning Through Tempo and Position
 
 The final category is execution. In fast-moving markets, **Execution Speed** can be a moat by itself. Teams that can quickly [Innovate, Leverage, and Commoditize](/strategies/ecosystem/innovate-leverage-commoditize) reset expectations before rivals catch up.

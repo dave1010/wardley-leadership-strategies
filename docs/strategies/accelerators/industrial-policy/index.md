@@ -104,6 +104,30 @@ Organizations can engage in industrial policy by:
 >       Compliance
 > ```
 
+### Wardley Map example — A market for recycled steel
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Builder [0.96, 0.62]
+component Low carbon steel [0.75, 0.62] label [12, 5]
+component Electric furnaces [0.36, 0.46] label [21, -6]
+component Scrap grading [0.51, 0.33] label [-93, -15]
+component Grid power [0.09, 0.81] label [12, 5]
+component Purity tests [0.20, 0.36] label [-37, 24]
+
+Builder -> Low carbon steel
+Low carbon steel -> Electric furnaces
+Low carbon steel -> Scrap grading
+Electric furnaces -> Grid power
+Scrap grading -> Purity tests
+
+evolve Purity tests 0.69
+```
+
+A public buyer could guarantee orders for recycled steel, yet mills still need to know which scrap they can use. Funding a common purity test lets smaller suppliers qualify for several mills with one certificate.
+
 ## 🗺️ **Real-World Examples**
 
 **Historical:** Aerospace industry funding – Boeing and Airbus grew rapidly on the back of government defense contracts, direct subsidies, and co-ownership arrangements, accelerating innovation and scale beyond pure private investment.

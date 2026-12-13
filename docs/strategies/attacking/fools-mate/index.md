@@ -95,6 +95,28 @@ sequenceDiagram
 
 The name "Fool's Mate" comes from the quickest possible checkmate in chess, achievable in just two moves if White plays very poorly. In chess, it occurs when a player leaves their king fatally exposed by making naive opening moves. Similarly, in business, a Fool's Mate happens when a company leaves a critical component of its strategy vulnerable due to poor situational awareness or complacency, allowing an attacker to achieve a surprisingly swift and decisive victory by exploiting that specific weakness. The opponent is "fooled" into a losing position by underestimating the threat or the significance of the targeted component.
 
+### Wardley Map example — Breaking the translation bottleneck
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Exporter [0.96, 0.49]
+component Customs filing [0.75, 0.49] label [12, 5]
+component Form conversion [0.51, 0.34] label [-112, -15]
+component Filing service [0.42, 0.61] label [12, 5]
+component Port code tables [0.16, 0.30] label [12, 5]
+
+Exporter -> Customs filing
+Customs filing -> Form conversion
+Customs filing -> Filing service
+Form conversion -> Port code tables
+
+evolve Form conversion 0.72
+```
+
+A broker earns a fee for translating each port’s codes. Suppose the ports publish a single maintained table overnight. Filing services can now ship the same converter with every subscription before the broker can renegotiate its per-form contracts.
+
 ## 🗺️ **Real-World Examples**
 
 ### Wardley's Content Production Scenario

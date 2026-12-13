@@ -81,6 +81,26 @@ Employing IPR can:
 - **Proactivity:** File early to stake claims before the market matures.
 - **Enforcement:** Be prepared to litigate or negotiate to uphold your rights.
 
+### Wardley Map example — Rights to a coating process
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Optician [0.96, 0.59]
+component Durable lenses [0.75, 0.59] label [12, 5]
+component Scratch coating [0.50, 0.37] label [0, 25]
+component Lens blanks [0.40, 0.68] label [12, 5]
+component Curing process [0.16, 0.32] label [12, 5]
+
+Optician -> Durable lenses
+Durable lenses -> Scratch coating
+Durable lenses -> Lens blanks
+Scratch coating -> Curing process
+```
+
+A patent covers the curing process. Trace which coatings actually require that step. A supplier using a different cure could sell equally durable lenses without depending on the patented method.
+
 ## 🗺️ **Real-World Examples**
 
 ### Pharmaceutical Patent Thickets

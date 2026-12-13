@@ -10,25 +10,29 @@ From electricity grids to cloud computing, each wave of industrialisation has sp
 
 Efficiency enables innovation: AI and automation commoditises execution, freeing human capacity for higher-order judgement and invention.
 
-## 🗺️ **Wardley Map Example**
+## 🗺️ **Wardley Map Example — A second opinion on every shipment**
 
 ```mermaid
 wardley-beta
-title Efficiency Enables Innovation
+size [760, 440]
 
-anchor User [0.95, 0.80]
-component New Decision Support Product [0.78, 0.18] (build)
-component API Composition Layer [0.60, 0.66] (build)
-component Commodity AI Inference [0.38, 0.84] (buy)
-component Utility Cloud Infrastructure [0.20, 0.94] (market)
+anchor Dispatcher [0.96, 0.38]
+component Delivery advice [0.77, 0.38] label [16, -6]
+component Rerouting assistant [0.58, 0.22] label [-138, 5]
+component Traffic feed [0.49, 0.67] label [12, 5]
+component AI inference [0.32, 0.59] label [-80, 25]
+component Cloud compute [0.10, 0.85] label [12, 5]
 
-User -> New Decision Support Product
-New Decision Support Product -> API Composition Layer
-API Composition Layer -> Commodity AI Inference
-Commodity AI Inference -> Utility Cloud Infrastructure
+Dispatcher -> Delivery advice
+Delivery advice -> Rerouting assistant
+Delivery advice -> Traffic feed
+Rerouting assistant -> AI inference
+AI inference -> Cloud compute
 
-evolve API Composition Layer 0.78
+evolve AI inference 0.81
 ```
+
+A dispatcher can afford to ask for a second route only on expensive journeys. If the cost of running the model falls far enough, the team can try suggesting alternatives for every parcel. Compare late arrivals on routes with and without suggestions.
 
 ## 🔀 Related Strategies
 

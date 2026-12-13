@@ -66,6 +66,27 @@ Confusion of Choice is a strategy rooted in consumer behavior research, where to
 
 This strategy shifts competition away from direct, feature-for-feature or price-for-price comparisons. It leverages cognitive biases such as decision fatigue and analysis paralysis, creating customer inertia and reducing price sensitivity. However, it also opens the door for "simplifier" competitors and can damage brand trust if overused.
 
+### Wardley Map example — Comparing phone plans
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Subscriber [0.96, 0.64]
+component Mobile data [0.75, 0.64] label [12, 5]
+component Bonus allowances [0.50, 0.36] label [-121, 25]
+component Tariff options [0.44, 0.57] label [-85, -15]
+component Network capacity [0.16, 0.81] label [12, 5]
+
+Subscriber -> Mobile data
+Mobile data -> Bonus allowances
+Mobile data -> Tariff options
+Bonus allowances -> Network capacity
+Tariff options -> Network capacity
+```
+
+A carrier sells dozens of combinations of rollover data and weekend bonuses on the same network. Replay one month’s usage against every tariff. The gap between the selected bill and the cheapest eligible bill measures the cost of confusion.
+
 ## 🗺️ **Real-World Examples**
 
 ### Mobile carrier plans

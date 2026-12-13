@@ -58,6 +58,27 @@ The core idea is to break a competitor's market into smaller segments that can b
 - Supporting multiple alternatives to prevent the rival from achieving scale.
 - Exploiting a competitor's constraints or weaknesses.
 
+### Wardley Map example — Splitting the accounting market
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Bookkeeper [0.96, 0.62]
+component Monthly accounts [0.75, 0.62] label [12, 5]
+component Farm ledgers [0.52, 0.31] label [-88, 25]
+component Rental ledgers [0.47, 0.47] label [21, 4]
+component Tax engine [0.16, 0.73] label [12, 5]
+
+Bookkeeper -> Monthly accounts
+Monthly accounts -> Farm ledgers
+Monthly accounts -> Rental ledgers
+Farm ledgers -> Tax engine
+Rental ledgers -> Tax engine
+```
+
+A challenger could offer separate editions for livestock and property managers on one tax engine. The incumbent has to decide whether each niche warrants its own support team. Track the cost of maintaining both editions as rules change.
+
 ## 🗺️ **Real-World Examples**
 
 - **IBM and Linux vs. Microsoft**: In 2000, IBM committed \$1 billion to support the Linux operating system, a free, open-source alternative to Microsoft Windows, to fragment Microsoft's dominance in operating systems. At the time, Windows was dominant and expensive for enterprise. IBM's backing gave Linux enterprise legitimacy, leading to its widespread adoption. This carved off a significant portion of what might have been Windows-only server deployments and created a thriving ecosystem outside Microsoft's control.

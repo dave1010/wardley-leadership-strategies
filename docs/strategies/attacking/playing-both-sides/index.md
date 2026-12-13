@@ -77,6 +77,29 @@ graph TD
     A --> C
 ```
 
+### Wardley Map example — Supplying rival charging networks
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Driver [0.96, 0.59]
+component Roadside charging [0.77, 0.59] label [12, 5]
+component Network A [0.58, 0.36] label [-69, 25]
+component Network B [0.50, 0.64] label [12, 5]
+component Meter module [0.32, 0.69] label [-92, 25]
+component Power [0.10, 0.83] label [12, 5]
+
+Driver -> Roadside charging
+Roadside charging -> Network A
+Roadside charging -> Network B
+Network A -> Meter module
+Network B -> Meter module
+Meter module -> Power
+```
+
+A meter maker can supply both networks even if they use incompatible plugs. Check how much of the meter each contract forces it to redesign. Two bespoke production lines would wipe out the benefit of a common order book.
+
 ## 🗺️ **Real-World Examples**
 
 ### DVD vs. HD-DVD vs. Blu-ray

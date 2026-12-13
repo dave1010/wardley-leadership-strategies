@@ -53,6 +53,28 @@ Tech Drops allows an organization to proactively define the future trajectory of
 
 The strategy hinges on visionary innovation, rigorous development in secrecy, and flawless execution. A novel technological concept is typically incubated away from public view (e.g., in a dedicated R&D lab or "skunkworks" project) to ensure the element of surprise. Simultaneously, the organization prepares for mass adoption by ensuring scalability of infrastructure, marketing, and support services. The launch is a high-impact, coordinated event designed to maximize market awareness and demonstrate the clear superiority or novelty of the innovation. The goal is to make the new technology appear as a sudden breakthrough, fundamentally changing what customers expect from products or services in that category.
 
+### Wardley Map example — A sudden change in captioning
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Broadcaster [0.96, 0.57]
+component Live captions [0.75, 0.57] label [12, 5]
+component Speech recognition [0.53, 0.29] label [-128, 25]
+component Name correction [0.36, 0.42] label [-55, 24]
+component Compute [0.16, 0.79] label [12, 5]
+
+Broadcaster -> Live captions
+Live captions -> Speech recognition
+Live captions -> Name correction
+Speech recognition -> Compute
+
+evolve Speech recognition 0.69
+```
+
+A vendor releases an offline recogniser that runs on ordinary laptops. If it meets broadcast latency limits, studios can cancel specialist hardware orders. Correctly spelling local names remains a separate buying decision.
+
 ## 🗺️ **Real-World Examples**
 
 ### Apple's iPhone Launch (2007)

@@ -8,6 +8,8 @@ Climatic patterns are broad forces that shape markets over time. They tend to pl
 
 Recognising these trends helps leaders anticipate how landscapes will evolve and adjust strategy before conditions shift.
 
+Each pattern includes an example. See [how to read the maps](/strategies#reading-the-example-maps) for a guide to the axes and symbols.
+
 ## Components
 
 Patterns in this category describe how different parts of a system mature and interact as they evolve.

@@ -66,6 +66,26 @@ By moving beyond cost-plus or competitor-based pricing, a strategic approach can
 - **Signal value and position:** Premium pricing can signal high quality and exclusivity, while low pricing can signal efficiency and value.
 - **Build a user base:** Offering a product for free or at a very low price (freemium or penetration pricing) can be a powerful way to quickly build a large user base.
 
+### Wardley Map example — Charging for a successful sale
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Seller [0.96, 0.55]
+component Completed order [0.75, 0.55] label [12, 5]
+component Buyer discovery [0.50, 0.36] label [-54, 24]
+component Checkout [0.40, 0.68] label [-63, 25]
+component Card processing [0.16, 0.81] label [12, 5]
+
+Seller -> Completed order
+Completed order -> Buyer discovery
+Completed order -> Checkout
+Checkout -> Card processing
+```
+
+A marketplace drops its listing fee and charges at checkout. Sellers can now try unusual products cheaply. Watch how many buyers find an item on the site and pay elsewhere, bypassing the only step that earns a fee.
+
 ## 🗺️ **Real-World Examples**
 
 ### Amazon Web Services (AWS)

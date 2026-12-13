@@ -6,6 +6,26 @@ Incumbents rarely lose because they lack resources; they lose because inertia bl
 
 Begin by mapping the user journey alongside your internal capabilities. Mark components that are stuck in legacy stages despite the market shifting rightward. These are the anchors holding you back. Convene a cross-functional session to catalogue the four forms of inertia—fear, culture, financial, and political—and tie each one to specific components on the map. For example, a profitable but declining product may be propped up by political capital or sunk-cost thinking. Use the [Managing Inertia](/strategies/defensive/managing-inertia) assessment checklist to prioritise which bottlenecks threaten your ability to respond. Commit to doctrine such as [Use a Common Language](/doctrines/use-a-common-language) and reinforce [Change Management](/terms/change-management) practices to create psychological safety for change.
 
+### Wardley Map example — The incentive to delay a renewal
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Factory manager [0.96, 0.62]
+component Equipment uptime [0.75, 0.62] label [12, 5]
+component Remote monitoring [0.50, 0.39] label [-64, 24]
+component Service visits [0.41, 0.65] label [32, 5] (inertia)
+component Callout bonuses [0.16, 0.41] label [-54, 24] (inertia)
+
+Factory manager -> Equipment uptime
+Equipment uptime -> Remote monitoring
+Equipment uptime -> Service visits
+Service visits -> Callout bonuses
+```
+
+Service engineers earn more from callouts than from preventing faults. Ask one branch to reward avoided downtime and compare repeat visits before extending the monitoring contract.
+
 ## 🔄 **Build a Renewal Cadence**
 
 Managing inertia is not a one-off campaign. Establish a renewal rhythm that pairs landscape reviews with action. Every quarter, redraw the map and run a pre-mortem: if a challenger overtook us, what did they exploit? Translate answers into concrete moves—ring-fence investment for modernization, rotate leaders through emerging units, and create sunset plans for products that no longer differentiate. Encourage teams to pilot [Open Approaches](/strategies/accelerators/open-approaches) or partnerships that let you learn faster than a pure defensive stance would allow. The objective is to transform inertia from a default state into a signal that invites intervention.

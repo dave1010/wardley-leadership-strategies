@@ -65,6 +65,28 @@ Actively managing these power dynamics is crucial for:
 - **Creating a Competitive Advantage:** By making yourself a critical, hard-to-replace part of the value chain (a "chokepoint"), you can create a powerful and defensible market position.
 - **Controlling the Market:** Influencing the power dynamics can allow you to shape the evolution of the market to your own advantage.
 
+### Wardley Map example — A second source for pump parts
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Plant manager [0.96, 0.57]
+component Pump repair [0.75, 0.57] label [12, 5]
+component Custom seal [0.51, 0.34] label [-83, -15]
+component Bearings [0.39, 0.71] label [12, 5]
+component Seal tooling [0.16, 0.31] label [-39, 24]
+
+Plant manager -> Pump repair
+Pump repair -> Custom seal
+Pump repair -> Bearings
+Custom seal -> Seal tooling
+
+evolve Seal tooling 0.64
+```
+
+Several firms quote for bearings, but only one owns the mould for the seal. Negotiate rights to the tooling and qualify a second mould maker. An extra distributor buying from the same mould changes little at renewal.
+
 ## 🗺️ **Real-World Examples**
 
 ### Intel in the PC Market ("Intel Inside")

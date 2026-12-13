@@ -62,6 +62,26 @@ This strategy is not about glorious victory, but about survival and inheritance.
 * **Long-Term Profitability:** While margins are thin during the attrition phase, the last player standing can potentially enjoy a stable, albeit low-margin, revenue stream from the consolidated market, or even raise prices once competition is eliminated.
 * **Creation of a Utility:** The end state of this strategy is often the creation of a stable, utility-like service that, while not exciting, is deeply embedded in the value chains of many other businesses.
 
+### Wardley Map example — Keeping the last film lab open
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Photographer [0.96, 0.70]
+component Film processing [0.75, 0.70] label [12, 5]
+component Collection routes [0.45, 0.54] label [-56, 24]
+component Standard prints [0.37, 0.78] label [12, 5]
+component Processing line [0.16, 0.68] label [12, 5]
+
+Photographer -> Film processing
+Film processing -> Collection routes
+Film processing -> Standard prints
+Standard prints -> Processing line
+```
+
+One lab can absorb orders from closing rivals on a partly idle line. Plot the extra miles per roll collected. If collection costs rise faster than the savings from fuller batches, winning the remaining volume can still sink the lab.
+
 ## 🗺️ **Real-World Examples**
 
 ### The Hard Drive Industry

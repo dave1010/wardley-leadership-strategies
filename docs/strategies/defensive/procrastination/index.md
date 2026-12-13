@@ -66,6 +66,28 @@ While it may seem counterintuitive, strategic procrastination can be a highly ef
 - **Focus on Core Competencies:** It allows you to focus your resources on what you do best, rather than diverting them to speculative new ventures.
 - **Leapfrogging:** You can often enter the market with a superior, second-generation product that learns from the mistakes of the first-generation offerings.
 
+### Wardley Map example — Waiting for a charger standard
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Fleet manager [0.96, 0.51]
+component Overnight charging [0.75, 0.51] label [12, 5]
+component Vehicle connector [0.50, 0.36] label [-60, 24]
+component Depot cabling [0.42, 0.64] label [-92, 25]
+component Grid power [0.16, 0.85] label [12, 5]
+
+Fleet manager -> Overnight charging
+Overnight charging -> Vehicle connector
+Overnight charging -> Depot cabling
+Depot cabling -> Grid power
+
+evolve Vehicle connector 0.69
+```
+
+Two incompatible connectors are still competing for fleet orders. A depot can lay cable now and rent adapters until vehicle orders settle the choice. The next fleet delivery sets a deadline for waiting.
+
 ## 🗺️ **Real-World Examples**
 
 ### Microsoft's Entry into the Browser Market

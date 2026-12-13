@@ -63,6 +63,29 @@ Algorithmic transparency is the deliberate act of making automated decisions leg
 
 Transparency shifts the competitive focus from "clever models" to "governed, trustworthy systems." It can raise the bar for competitors, making opaque solutions less acceptable. It also reduces the fear that automation is arbitrary, making users more willing to accept change.
 
+### Wardley Map example — Explaining a declined application
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Applicant [0.96, 0.52]
+component Decision appeal [0.77, 0.52] label [16, -6]
+component Reason codes [0.58, 0.38] label [-96, 25]
+component Case review [0.49, 0.66] label [12, 5]
+component Scoring model [0.32, 0.42] label [-96, 25]
+component Application record [0.10, 0.69] label [12, 5]
+
+Applicant -> Decision appeal
+Decision appeal -> Reason codes
+Decision appeal -> Case review
+Reason codes -> Scoring model
+Case review -> Application record
+Scoring model -> Application record
+```
+
+A reviewer needs the exact inputs and model version behind the reason code. Try correcting one disputed income entry and reproducing the decision. A readable explanation has limited value if nobody can act on the correction.
+
 ## 🗺️ **Real-World Examples**
 
 ### Banking model risk management disclosures

@@ -72,6 +72,28 @@ The Ambush strategy relies on keen competitor intelligence, patience, and decisi
 
 Secrecy in planning the counter-move is crucial, as is the rapid, forceful execution of the Ambush to maximize its disorienting effect on the targeted competitor.
 
+### Wardley Map example — When map export becomes free
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Facilitator [0.96, 0.53]
+component Shared maps [0.75, 0.53] label [12, 5]
+component Live editing [0.50, 0.38] label [-38, 24]
+component Map export [0.42, 0.62] label [-75, 25]
+component Image encoding [0.16, 0.76] label [12, 5]
+
+Facilitator -> Shared maps
+Shared maps -> Live editing
+Shared maps -> Map export
+Map export -> Image encoding
+
+evolve Map export 0.82
+```
+
+Suppose NewMap launches paid export just as LWM releases its exporter under an open licence. If other tools adopt it, buyers can drop export from their shortlist criteria. Live editing still gives them a reason to compare tools.
+
 ## 🗺️ **Real-World Examples**
 
 ### Microsoft Bundling Internet Explorer with Windows (vs. Netscape)

@@ -82,6 +82,26 @@ Although Land Grab appears risky, it actually trades uncertainty for control whe
 5. **Fortify the lead.** Lock in advantage through exclusive agreements, operational excellence, and continuous feedback loops that keep the position attractive as the market matures.
 6. **Re-evaluate relentlessly.** Monitor adoption, regulation, and technological shifts to pivot, double down, or gracefully exit before the position becomes a liability.
 
+### Wardley Map example — Securing the first locker sites
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Shopper [0.96, 0.53]
+component Parcel collection [0.75, 0.53] label [12, 5]
+component Station locations [0.51, 0.34] label [-110, -15]
+component Parcel lockers [0.42, 0.62] label [12, 5]
+component Lease agreements [0.16, 0.39] label [12, 5]
+
+Shopper -> Parcel collection
+Parcel collection -> Station locations
+Parcel collection -> Parcel lockers
+Station locations -> Lease agreements
+```
+
+A carrier signs leases at busy stations while landlords are still pricing the space as ordinary storage. Compare parcels collected per site with the minimum rent. A large footprint can commit the carrier to years of empty lockers.
+
 ## 🗺️ **Real-World Examples**
 
 ### Tesla Supercharger Network

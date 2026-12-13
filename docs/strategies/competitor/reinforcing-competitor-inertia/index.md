@@ -67,6 +67,28 @@ This strategy is valuable because it turns a competitor's strength (past success
 
 The core idea is to introduce changes that the competitor is likely to resist. This could involve new technologies, business models, or market approaches. By consistently applying pressure and highlighting the competitor's inaction, you can reinforce their inertia and widen the gap between your organization and theirs. This strategy requires keen observation, a deep understanding of the competitor's weaknesses, and the ability to anticipate their reactions.
 
+### Wardley Map example — The cost of another desktop upgrade
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Designer [0.96, 0.58]
+component Shared drawings [0.75, 0.58] label [12, 5]
+component Local extensions [0.51, 0.35] label [-112, 25] (inertia)
+component Hosted editing [0.42, 0.64] label [-48, 24]
+component Desktop licences [0.16, 0.57] label [32, 5] (inertia)
+
+Designer -> Shared drawings
+Shared drawings -> Local extensions
+Shared drawings -> Hosted editing
+Local extensions -> Desktop licences
+
+evolve Hosted editing 0.83
+```
+
+A challenger offers a converter for popular desktop extensions. The incumbent responds with longer licence renewals to retain developers. Each renewal adds another customer entitled to desktop support as editing moves online.
+
 ## 🗺️ **Real-World Examples**
 
 - **Kodak and Digital Photography:** Kodak long dominated film photography and was very slow to embrace digital cameras (fearing cannibalization of its film business). Competitors like Sony and Canon exploited this inertia by aggressively advancing digital camera technology and capturing the consumer market. Kodak's leadership, wedded to film, responded by doubling down on film's profitability and only timidly engaging with digital. They effectively reinforced Kodak's inertia by continuing to innovate in digital, which made Kodak cling even more desperately to its fading film sales. Kodak's fear of change ("protect the film business at all costs") was reinforced by the market shift; it kept them stuck until it was too late. In 2012, Kodak filed for bankruptcy, having been unable to overcome its own inertia. Competitors had forced the issue by pushing the new technology that Kodak resisted.

@@ -69,6 +69,28 @@ This is a high-risk strategy for companies with significant market power. The pr
 - **Marginalize Competitors:** It is a direct assault on competitors, aiming to make their standards-compliant products obsolete.
 - **Increase Switching Costs:** The proprietary extensions create a strong lock-in effect, making it difficult for customers to switch to a competitor.
 
+### Wardley Map example — Where a shared calendar stops working
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Organiser [0.96, 0.62]
+component Group scheduling [0.75, 0.62] label [12, 5]
+component Room preferences [0.50, 0.36] label [-123, -15]
+component Meeting invites [0.40, 0.68] label [12, 5]
+component Private fields [0.21, 0.33] label [12, 5]
+component Calendar format [0.06, 0.81] label [12, 5]
+
+Organiser -> Group scheduling
+Group scheduling -> Room preferences
+Group scheduling -> Meeting invites
+Room preferences -> Private fields
+Meeting invites -> Calendar format
+```
+
+A vendor accepts standard invites and adds private fields for room preferences. Try editing an invite in another client and sending it back. If the room choice disappears, users now need the vendor’s client for the full workflow.
+
 ## 🗺️ **Real-World Examples**
 
 ### Success: Microsoft's Browser Wars

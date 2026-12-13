@@ -67,6 +67,26 @@ This tactic allows you to extract maximum value from an asset that would otherwi
 - Package and market the asset, ensuring due diligence remains superficial.
 - Execute the sale swiftly before the asset’s issues become widely known.
 
+### Wardley Map example — What a buyer can miss
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Subscriber [0.96, 0.62]
+component Reliable broadband [0.75, 0.62] label [12, 5]
+component Router [0.40, 0.68] label [12, 5]
+component Local connection [0.43, 0.58] label [-128, -6]
+component Buried cable [0.16, 0.39] label [-42, 24] (inertia)
+
+Subscriber -> Reliable broadband
+Reliable broadband -> Router
+Reliable broadband -> Local connection
+Local connection -> Buried cable
+```
+
+A seller highlights new routers and recurring fees. A buyer tracing the connection down to the cable should ask for repair records by street. Replacing a buried network could cost more than the entire subscriber book is worth.
+
 ## 🗺️ **Real-World Examples**
 
 ### AOL–Time Warner Merger (2000)

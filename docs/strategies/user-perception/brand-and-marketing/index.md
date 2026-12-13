@@ -77,6 +77,27 @@ In markets saturated with similar offerings, a compelling brand narrative provid
 
 Effective application begins with a deep, empathetic understanding of the target customer segment – their motivations, pain points, values, and identity. This insight is the foundation for crafting authentic brand messages and narratives that genuinely resonate, creating a meaningful connection and sense of relevance. Implementation involves strategically positioning the brand within the market landscape, sometimes requiring sophisticated tactics like dual branding to effectively engage diverse niches without compromising the main brand's integrity. Consistent execution of this brand strategy across all customer touchpoints is vital for building and reinforcing the desired perception.
 
+### Wardley Map example — What a roaster puts on the bag
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Coffee drinker [0.96, 0.62]
+component Morning coffee [0.75, 0.62] label [12, 5]
+component Farm story [0.51, 0.34] label [-72, 25]
+component Roasted beans [0.41, 0.67] label [12, 5]
+component Batch records [0.16, 0.44] label [-46, 24]
+
+Coffee drinker -> Morning coffee
+Morning coffee -> Farm story
+Morning coffee -> Roasted beans
+Farm story -> Batch records
+Roasted beans -> Batch records
+```
+
+A roaster puts the farm and harvest date on each bag. Batch records support a claim customers can check. Compare repeat orders for labelled and plain bags from the same roast to isolate the value of the story.
+
 ## 🗺️ **Real-World Examples**
 
 ### BlackBerry's "It's not a toy" Campaign

@@ -64,6 +64,27 @@ Companies use Threat Acquisition to:
 - **Maintain market leadership:** By acquiring potential disruptors, a company can protect its dominant position.
 - **Prevent a competitor from acquiring the target:** It can also be a defensive move to stop a rival from gaining a strategic advantage.
 
+### Wardley Map example — Buying a route to the customer
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Restaurant owner [0.96, 0.55]
+component Table bookings [0.75, 0.55] label [12, 5]
+component Waitlist app [0.53, 0.28] label [-77, 25]
+component Booking directory [0.42, 0.63] label [12, 5]
+component Table inventory [0.16, 0.48] label [-51, 24]
+
+Restaurant owner -> Table bookings
+Table bookings -> Waitlist app
+Table bookings -> Booking directory
+Waitlist app -> Table inventory
+Booking directory -> Table inventory
+```
+
+A directory considers buying a small waitlist app. The warning sign is diners returning straight to the app for their next reservation. Check whether those bookings would bypass the directory and assess the effect of a purchase on restaurant choice.
+
 ## 🗺️ **Real-World Examples**
 
 ### Facebook's Acquisition of Instagram

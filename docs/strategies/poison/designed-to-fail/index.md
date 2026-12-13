@@ -70,6 +70,26 @@ Deploy this strategy when an adjacent or emerging market may threaten your core 
 - Channel resources away from more impactful ventures.
 - Shape market perceptions to your advantage.
 
+### Wardley Map example — When one poor pilot damages a market
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Householder [0.96, 0.43]
+component Heating advice [0.75, 0.43] label [16, -6]
+component Retrofit survey [0.53, 0.29] label [-97, 25]
+component Installer quotes [0.42, 0.61] label [12, 5]
+component Heat loss model [0.16, 0.38] label [12, 5]
+
+Householder -> Heating advice
+Heating advice -> Retrofit survey
+Heating advice -> Installer quotes
+Retrofit survey -> Heat loss model
+```
+
+Suppose a supplier threatened by insulation services sponsors a pilot using a model unsuited to older homes. Poor savings could discredit every provider. An independent trial using measured heat loss helps separate a flawed pilot from a flawed service.
+
 ## 🗺️ **Real-World Examples**
 
 ### HD DVD Format

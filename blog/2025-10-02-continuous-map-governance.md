@@ -32,6 +32,28 @@ Wardley Maps were originally static artefacts, capturing a single moment in time
 
 An AI-enabled stack can stream live data into the map. Usage telemetry can show where user needs are fragmenting, cost analytics can highlight components that are becoming commodities, and anomaly detection can uncover new experiments. Instrumentation turns doctrine into code. Policies can decide when to hand off from Pioneers to Settlers to Town Planners, or when to retire custom solutions in favour of utilities. Leaders can define thresholds that automatically flag when agents move outside of their evolutionary lane.
 
+### Wardley Map example — A trigger for redrawing the map
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Claims handler [0.96, 0.54]
+component Complete case file [0.75, 0.54] label [12, 5]
+component Evidence review [0.51, 0.33] label [-55, 24]
+component Text extraction [0.44, 0.56] label [-97, 25]
+component Document storage [0.16, 0.82] label [12, 5]
+
+Claims handler -> Complete case file
+Complete case file -> Evidence review
+Complete case file -> Text extraction
+Text extraction -> Document storage
+
+evolve Text extraction 0.79
+```
+
+Treat the arrow as a hypothesis. When two suppliers can process the same sample at comparable accuracy, ask the team to replay the hardest handwritten forms. Move extraction right only if switching also works on those cases.
+
 ## Leadership loops in three horizons
 
 1. **Sense** – Agents watch the landscape for shifts in user need, competitor posture, and ecosystem signals. The leadership task is to decide which signals matter and to prune noise so the map remains legible.

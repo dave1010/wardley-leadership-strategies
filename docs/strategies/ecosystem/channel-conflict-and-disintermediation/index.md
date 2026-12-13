@@ -85,6 +85,29 @@ flowchart LR
 
 The diagram highlights how launching a direct route introduces a new feedback loop with customers while simultaneously creating tension with incumbent intermediaries that leaders must proactively manage.
 
+### Wardley Map example — Selling spare parts directly
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Mechanic [0.96, 0.62]
+component Next day parts [0.75, 0.62] label [12, 5]
+component Factory shop [0.50, 0.36] label [-87, 25]
+component Distributor [0.41, 0.67] label [12, 5]
+component Parts catalogue [0.13, 0.58] label [-52, 24]
+component Local stock [0.09, 0.73] label [12, 5]
+
+Mechanic -> Next day parts
+Next day parts -> Factory shop
+Next day parts -> Distributor
+Factory shop -> Parts catalogue
+Distributor -> Parts catalogue
+Distributor -> Local stock
+```
+
+A manufacturer can use its catalogue to sell direct. If distributors respond by holding fewer parts, the factory has to replace the local stock that made next-day delivery possible. Compare time off the road across both channels.
+
 ## 🗺️ **Real-World Examples**
 
 ### Apple's Retail Stores

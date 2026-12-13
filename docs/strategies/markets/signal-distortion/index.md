@@ -66,6 +66,26 @@ The primary motivation for using this strategy is to gain a competitive advantag
 - **Create market uncertainty:** Sow confusion and doubt, which can slow down competitor decision-making and create opportunities for you to exploit.
 - **Damage a competitor's reputation:** Subtly spread information that undermines a competitor's credibility or the perceived quality of their products.
 
+### Wardley Map example — Counting trials as customers
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Procurement lead [0.96, 0.52]
+component Reliable forecasts [0.75, 0.52] label [12, 5]
+component Analyst estimates [0.51, 0.33] label [-117, 25]
+component Renewal records [0.41, 0.65] label [12, 5]
+component Reported trials [0.16, 0.43] label [12, 5]
+
+Procurement lead -> Reliable forecasts
+Reliable forecasts -> Analyst estimates
+Reliable forecasts -> Renewal records
+Analyst estimates -> Reported trials
+```
+
+A vendor counts free trials as deployments and analysts raise their forecasts. A rival planning capacity can compare the implied growth with paid renewals. A widening gap is a reason to question the forecast before ordering equipment.
+
 ## 🗺️ **Real-World Examples**
 
 ### "Vaporware" Announcements

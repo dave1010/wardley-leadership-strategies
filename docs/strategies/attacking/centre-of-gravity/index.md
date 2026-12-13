@@ -79,6 +79,29 @@ mindmap
       (Competitors orbit)
 ```
 
+### Wardley Map example — Where animators gather
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Animator [0.96, 0.45]
+component Character motion [0.77, 0.45] label [16, -6]
+component Motion research [0.65, 0.17] label [-107, 25]
+component Studio tools [0.50, 0.61] label [12, 5]
+component Capture lab [0.32, 0.35] label [-78, 25]
+component Compute [0.10, 0.79] label [12, 5]
+
+Animator -> Character motion
+Character motion -> Motion research
+Character motion -> Studio tools
+Motion research -> Capture lab
+Studio tools -> Capture lab
+Capture lab -> Compute
+```
+
+A studio could give visiting artists time in its capture lab in exchange for public demonstrations. Watch who returns to work together after the booking ends. That is where a hiring advantage might emerge.
+
 ## 🗺️ **Real-World Examples**
 
 ### Silicon Valley as a Tech Hub

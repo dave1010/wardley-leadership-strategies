@@ -55,6 +55,27 @@ time_horizon: Fast impact
 
 The purpose of bundling is often to **drive adoption of a new or disruptive component** by coupling it with existing demand. Origins lie in price bundling (e.g. sell two complementary goods together), but strategically it's used to push changes covertly. Key principle: ensure the bundle's overall value proposition is positive for the user, so they accept the "bad" with the good. This can accelerate evolution -- for example, forcing an upgrade by bundling a necessary service with an upgraded one. It was infamously used in tech to introduce new standards hidden in bigger releases. In practice, bundling hides or offsets something that might face resistance by delivering it alongside something the user needs or wants.
 
+### Wardley Map example — Support in a payroll subscription
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Employer [0.96, 0.61]
+component Payroll service [0.75, 0.61] label [12, 5]
+component Priority support [0.50, 0.39] label [-101, 25]
+component Payslips [0.40, 0.69] label [12, 5]
+component Payroll engine [0.16, 0.65] label [12, 5]
+
+Employer -> Payroll service
+Payroll service -> Priority support
+Payroll service -> Payslips
+Priority support -> Payroll engine
+Payslips -> Payroll engine
+```
+
+A supplier includes priority support in every payslip subscription. Compare renewals among firms that never call with those that use the service each month. The first group has a reason to switch to a cheaper standalone offer.
+
 ## 🗺️ **Real-World Examples**
 
 ### Historical: Microsoft bundling Internet Explorer with Windows

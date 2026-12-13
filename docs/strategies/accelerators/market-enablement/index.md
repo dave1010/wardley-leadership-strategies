@@ -68,6 +68,28 @@ Market Enablement typically involves one or more of the following actions:
 - **Lowering Barriers to Entry:** Actively working to reduce technical, financial, or regulatory hurdles for new entrants.
 The enabling entity usually has a clear strategy to benefit from the larger, more active market, often by selling complementary products or services, leveraging network effects, or capturing value at a different point in the value chain.
 
+### Wardley Map example — Opening up lift maintenance
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Building manager [0.96, 0.63]
+component Lift servicing [0.75, 0.63] label [12, 5]
+component Fault diagnosis [0.50, 0.39] label [0, 25]
+component Spare parts [0.40, 0.68] label [12, 5]
+component Diagnostic access [0.16, 0.34] label [-61, 24]
+
+Building manager -> Lift servicing
+Lift servicing -> Fault diagnosis
+Lift servicing -> Spare parts
+Fault diagnosis -> Diagnostic access
+
+evolve Diagnostic access 0.77
+```
+
+Independent engineers can already buy parts. Give them a documented diagnostic port and a way to prove compatibility. Count how many can quote for the same repair without subcontracting back to the manufacturer.
+
 ## 🗺️ **Real-World Examples**
 
 ### IBM and Linux Promotion

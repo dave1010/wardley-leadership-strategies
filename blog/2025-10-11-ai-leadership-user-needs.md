@@ -31,6 +31,27 @@ Wardley reminds us to map user needs before we map value chains. The practice of
 
 Use your map reviews to test the balance across the tiers. For every initiative, ask yourself: which layer are we serving, and what signals prove it? If the board report only contains metrics for expressed and expected needs, you are funding predictability but starving discovery. Rotate your metrics to include measures of hypothesised learning, such as the time it takes to run an experiment, the number of latent needs validated, and the share of engineering capacity that is spent on discovery.
 
+### Wardley Map example — The request for a travel app
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Commuter [0.96, 0.55]
+component Arrive on time [0.75, 0.55] label [12, 5]
+component Early warning [0.56, 0.18] label [-91, 25]
+component Mobile app [0.41, 0.65] label [12, 5]
+component Train status [0.16, 0.71] label [12, 5]
+
+Commuter -> Arrive on time
+Arrive on time -> Early warning
+Arrive on time -> Mobile app
+Early warning -> Train status
+Mobile app -> Train status
+```
+
+The commuter asks for an app and expects accurate train times. The bet on the left is that a warning before leaving home would help more. Send alerts manually for a week and ask how often they changed the journey.
+
 ## Combine LLM insight mining with situational awareness
 
 Large language models can now process user-generated content at scale. Recent work on LLM-driven analysis of product reviews has shown how models can extract product attributes, connect sentiment to satisfaction, and feed prioritisation frameworks like IPA-Kano to spotlight hidden demand patterns ([Wei et al., 2025](https://doi.org/10.1016/j.aei.2025.103268)). Treat these systems as co-analysts that can surface the needs that are obscured by the backlog data. Pipe the findings back into your map: annotate components with the needs layer they reinforce and whether sentiment signals rising dissatisfaction or untapped appetite.

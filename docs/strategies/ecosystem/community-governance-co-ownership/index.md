@@ -64,6 +64,29 @@ Stickiness comes from the cost of leaving and the benefit of staying. Co-ownersh
 
 When these are balanced with fairness and clear rules, the ecosystem becomes the default coordination arena for its participants.
 
+### Wardley Map example — Who decides which paths count
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Cyclist [0.96, 0.50]
+component Safe route [0.77, 0.50] label [12, 5]
+component Local hazard notes [0.60, 0.31] label [-127, 25]
+component Route planner [0.50, 0.63] label [12, 5]
+component Shared trail map [0.32, 0.42] label [0, 25]
+component Editing rules [0.10, 0.29] label [-41, 24]
+
+Cyclist -> Safe route
+Safe route -> Local hazard notes
+Safe route -> Route planner
+Local hazard notes -> Shared trail map
+Route planner -> Shared trail map
+Shared trail map -> Editing rules
+```
+
+Cycling clubs jointly own the trail map. Give clubs a vote on how disputed closures are recorded and let any planner use the result. Track whether clubs keep correcting paths outside their own members’ usual routes.
+
 ## 🗺️ **Real-World Examples**
 
 ### Linux Foundation

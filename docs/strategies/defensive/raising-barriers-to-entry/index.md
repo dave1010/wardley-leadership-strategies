@@ -54,6 +54,29 @@ This is a powerful defensive move for established players. The key benefits are:
 - **Increasing Customer Stickiness:** Customers who are embedded in a broad ecosystem of products and services are less likely to switch to a new provider with a more limited offering.
 - **Creating a Perception of Value:** A comprehensive, bundled solution can be perceived as offering more value and quality than a collection of standalone products.
 
+### Wardley Map example — Expanding a procurement checklist
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Finance director [0.96, 0.60]
+component Group payroll [0.75, 0.60] label [12, 5]
+component Local tax rules [0.50, 0.36] label [-97, -15]
+component Audit reports [0.36, 0.55] label [0, 25]
+component Bank transfers [0.39, 0.71] label [12, 5]
+component Country updates [0.16, 0.39] label [-55, 24]
+
+Finance director -> Group payroll
+Group payroll -> Local tax rules
+Group payroll -> Audit reports
+Group payroll -> Bank transfers
+Local tax rules -> Country updates
+Audit reports -> Country updates
+```
+
+An incumbent includes updates for twenty countries in its base contract. If buyers require that coverage at tender, entrants must fund it before winning a first customer. A single-country employer has little reason to accept that condition.
+
 ## 🗺️ **Real-World Examples**
 
 ### Microsoft Office Suite

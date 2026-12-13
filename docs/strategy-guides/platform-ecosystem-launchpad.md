@@ -6,6 +6,29 @@ This guide helps product leaders assemble a coherent play that turns a different
 
 Start by mapping your current value chain and identifying the anchor capability that keeps users loyal. Evaluate nearby needs that competitors satisfy poorly—payments, identity, analytics, or compliance. Use [Platform Envelopment](/strategies/ecosystem/platform-envelopment) logic to determine which adjacent markets can be merged into your offering without diluting focus. When an adjacency shares users and routines with your core, bundle it so that your ecosystem becomes the default destination.
 
+### Wardley Map example — Matching a venue to a band
+
+```mermaid
+wardley-beta
+size [760, 440]
+
+anchor Promoter [0.96, 0.50]
+component Booked gig [0.77, 0.50] label [12, 5]
+component Venue calendar [0.58, 0.36] label [-104, 25]
+component Artist availability [0.51, 0.59] label [12, 5]
+component Booking exchange [0.32, 0.41] label [-123, 25]
+component Payments [0.10, 0.80] label [12, 5]
+
+Promoter -> Booked gig
+Booked gig -> Venue calendar
+Booked gig -> Artist availability
+Venue calendar -> Booking exchange
+Artist availability -> Booking exchange
+Booking exchange -> Payments
+```
+
+A promoter needs a free room on a night the band can play. Start with one city and count dates where both sides can commit. If venue calendars are empty, adding more bands will do little for bookings.
+
 ## ⚖️ **Design the Two-Sided Incentives**
 
 A platform falters when one side of the market lags. Use a Wardley Map to visualize each participant journey and pinpoint friction. Offer credible incentives to the side that is harder to attract: subsidies, marketing support, or accelerated onboarding. Draw from [Two-Factor Markets](/strategies/ecosystem/two-factor-markets) by sequencing growth—first secure the side that values differentiation, then commoditize access for the other side with clear APIs and predictable economics. Track liquidity metrics so you can rebalance quickly.
